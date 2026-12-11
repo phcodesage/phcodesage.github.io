@@ -64,15 +64,85 @@
   paintTheme();
 
   // Featured work carousel
+  const viewer = document.querySelector('.work-viewer');
   const carousel = document.querySelector('.work-carousel');
   const track = carousel?.querySelector('.work-track');
   const slides = [...(carousel?.querySelectorAll('.project-card') ?? [])];
+  const viewButtons = [...(viewer?.querySelectorAll('[data-work-view]') ?? [])];
   const dots = carousel?.querySelector('.work-dots');
   const status = carousel?.querySelector('.work-status');
   const previous = carousel?.querySelector('[data-work-prev]');
   const next = carousel?.querySelector('[data-work-next]');
+  const miniImage = document.querySelector('.work-mini-media img');
+  const miniTitle = document.querySelector('.work-mini-title');
+  const miniDescription = document.querySelector('.work-mini-description');
+  const miniLink = document.querySelector('.work-mini-link');
+  const miniAside = document.querySelector('.work-mini');
+  const miniList = document.querySelector('.work-mini-list');
   let current = 0;
   let scrollTimer;
+
+  function updateMini(slide) {
+    if (!slide) return;
+    const image = slide.querySelector('img');
+    const title = slide.querySelector('b')?.textContent || '';
+    const description = slide.querySelector('small')?.textContent || '';
+    if (miniImage && image) {
+      miniImage.src = image.src;
+      miniImage.alt = image.alt;
+    }
+    if (miniTitle) miniTitle.textContent = title;
+    if (miniDescription) miniDescription.textContent = description;
+    if (miniLink) {
+      miniLink.href = slide.href;
+      if (slide.target) miniLink.target = slide.target;
+      else miniLink.removeAttribute('target');
+      if (slide.rel) miniLink.rel = slide.rel;
+      else miniLink.removeAttribute('rel');
+    }
+  }
+
+  function renderUpNext(index) {
+    if (!miniList) return;
+    miniList.replaceChildren();
+    for (let offset = 1; offset < slides.length; offset += 1) {
+      const slide = slides[(index + offset) % slides.length];
+      const image = slide.querySelector('img');
+      const item = document.createElement('a');
+      const copy = document.createElement('span');
+      const title = document.createElement('b');
+      const description = document.createElement('small');
+      item.className = 'work-mini-item';
+      item.href = slide.href;
+      if (slide.target) item.target = slide.target;
+      if (slide.rel) item.rel = slide.rel;
+      if (image) {
+        const thumbnail = document.createElement('img');
+        thumbnail.src = image.src;
+        thumbnail.alt = '';
+        item.append(thumbnail);
+      }
+      copy.className = 'work-mini-item-copy';
+      title.textContent = slide.querySelector('b')?.textContent || '';
+      description.textContent = slide.querySelector('small')?.textContent || '';
+      copy.append(title, description);
+      item.append(copy);
+      miniList.append(item);
+    }
+  }
+
+  function selectSlide(slide) {
+    if (!slide) return;
+    const index = slides.indexOf(slide);
+    slides.forEach(item => item.classList.toggle('selected', item === slide));
+    if (viewer?.dataset.view === 'carousel') {
+      renderUpNext(index);
+      miniAside?.setAttribute('aria-label', 'Up next projects');
+    } else {
+      updateMini(slide);
+      miniAside?.setAttribute('aria-label', 'Selected project preview');
+    }
+  }
 
   function goTo(index, announce = true, instant = false) {
     if (!track || !slides.length) return;
@@ -80,6 +150,7 @@
     const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const centeredLeft = slides[current].offsetLeft - (track.clientWidth - slides[current].clientWidth) / 2;
     track.scrollTo({ left: centeredLeft, behavior: instant || reduceMotion ? 'auto' : 'smooth' });
+    selectSlide(slides[current]);
     dots?.querySelectorAll('.work-dot').forEach((dot, i) => dot.setAttribute('aria-current', String(i === current)));
     if (previous) previous.disabled = current === 0;
     if (next) next.disabled = current === slides.length - 1;
@@ -87,7 +158,9 @@
   }
 
   if (carousel && track && slides.length && dots) {
-    slides.forEach((_, i) => {
+    slides.forEach((slide, i) => {
+      slide.addEventListener('pointerenter', () => selectSlide(slide));
+      slide.addEventListener('focus', () => selectSlide(slide));
       const dot = document.createElement('button');
       dot.type = 'button';
       dot.className = 'work-dot';
@@ -119,6 +192,39 @@
     }, { passive: true });
     goTo(0, false, true);
   }
+
+  viewButtons.forEach(button => button.addEventListener('click', () => {
+    if (!viewer) return;
+    const view = button.dataset.workView;
+    viewer.dataset.view = view;
+    viewButtons.forEach(item => {
+      const active = item === button;
+      item.classList.toggle('active', active);
+      item.setAttribute('aria-pressed', String(active));
+    });
+    slides.forEach((slide, i) => {
+      if (view === 'carousel') {
+        slide.setAttribute('aria-roledescription', 'slide');
+        slide.setAttribute('aria-label', `${i + 1} of ${slides.length}`);
+      } else {
+        slide.removeAttribute('aria-roledescription');
+        slide.setAttribute('aria-label', slide.querySelector('b')?.textContent || '');
+      }
+    });
+    if (track) {
+      track.setAttribute('aria-label', view === 'carousel' ? 'Project slides' : `${view} project view`);
+      track.tabIndex = view === 'carousel' ? 0 : -1;
+    }
+    if (carousel) {
+      if (view === 'carousel') carousel.setAttribute('aria-roledescription', 'carousel');
+      else carousel.removeAttribute('aria-roledescription');
+    }
+    if (view === 'carousel') goTo(current, false, true);
+    else {
+      if (track) track.scrollLeft = 0;
+      selectSlide(slides[current]);
+    }
+  }));
 
   // Toast
   const bar = document.querySelector('#snackbar');

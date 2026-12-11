@@ -207,12 +207,6 @@
                 "position": 4,
                 "url": "https://phcodesage.github.io/case-studies/sage-cinema.html",
                 "name": "Sage Cinema — Movie, Series & Anime Streaming Discovery Platform"
-              },
-              {
-                "@type": "ListItem",
-                "position": 5,
-                "url": "https://phcodesage.github.io/case-studies/cookie-checkpoint.html",
-                "name": "Cookie Checkpoint — On-Chain Daily Check-In Application"
               }
             ]
           },
@@ -262,14 +256,14 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;700&display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
-    <link rel="stylesheet" href="styles/paper.css?v=20261211a" />
+    <link rel="stylesheet" href="styles/paper.css?v=20261211g" />
     <script>
       try {
         const theme = localStorage.getItem('phcodesage-theme');
         if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
       } catch {}
     </script>
-    <script src="paper.js?v=20261211a" defer></script>
+    <script src="paper.js?v=20261211d" defer></script>
     <script src="site-analytics.js?v=20261111" defer></script>
   </head>
   <body>
@@ -308,46 +302,82 @@
                 <a class="btn-teal" href="#work">My portfolio <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
               </div>
             </div>
+            <div class="home-socials" aria-label="Social links">
+              <a class="btn-ghost home-social youtube" href="https://www.youtube.com/@phcodesage" target="_blank" rel="noreferrer"><i class="bi bi-youtube" aria-hidden="true"></i>YouTube</a>
+              <a class="btn-ghost home-social linkedin" href="https://www.linkedin.com/in/rechcel-araneta-624781167/" target="_blank" rel="noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a>
+              <a class="btn-ghost home-social instagram" href="https://www.instagram.com/phcodesage/" target="_blank" rel="noreferrer"><i class="bi bi-instagram" aria-hidden="true"></i>Instagram</a>
+              <a class="btn-ghost home-social threads" href="https://www.threads.com/@phcodesage" target="_blank" rel="noreferrer"><i class="bi bi-threads" aria-hidden="true"></i>Threads</a>
+              <a class="btn-ghost home-social x" href="https://x.com/phcodesage" target="_blank" rel="noreferrer"><i class="bi bi-twitter-x" aria-hidden="true"></i>X</a>
+            </div>
           </div>
         </section>
 
         <!-- WORK -->
         <section id="work" class="panel" role="tabpanel" aria-labelledby="work-title">
           <div class="col-lg">
-            <h2 id="work-title" class="section-title plain">Works</h2>
-            <div class="work-carousel" role="region" aria-roledescription="carousel" aria-label="Featured work">
+            <div class="work-viewer" data-view="carousel">
+              <div class="work-head">
+                <h2 id="work-title" class="section-title plain">Works</h2>
+                <div class="work-toolbar" role="toolbar" aria-label="Choose works view">
+                  <button class="work-view-btn" type="button" data-work-view="grid" aria-label="Grid view" aria-pressed="false"><i class="bi bi-grid-3x3-gap-fill" aria-hidden="true"></i><span>Grid</span></button>
+                  <button class="work-view-btn" type="button" data-work-view="list" aria-label="List view" aria-pressed="false"><i class="bi bi-list-ul" aria-hidden="true"></i><span>List</span></button>
+                  <button class="work-view-btn active" type="button" data-work-view="carousel" aria-label="Carousel view" aria-pressed="true"><i class="bi bi-view-list" aria-hidden="true"></i><span>Carousel</span></button>
+                </div>
+              </div>
+              <div class="work-layout">
+                <div class="work-carousel" role="region" aria-roledescription="carousel" aria-label="Featured work">
               <div class="work-track" tabindex="0" aria-label="Project slides">
-                <a class="project-card" role="group" aria-roledescription="slide" aria-label="1 of 8" href="case-studies/unbreakable-you.html" data-analytics-project="unbreakable-you">
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="1 of 7" href="case-studies/unbreakable-you.html" data-analytics-project="unbreakable-you">
                   <img src="assets/projects/thumbs/unbreakable-you.webp" alt="Unbreakable You project preview" loading="lazy" /><b>Unbreakable You</b><small>Client · coaching site</small>
                 </a>
-                <a class="project-card" role="group" aria-roledescription="slide" aria-label="2 of 8" href="case-studies/exceed-learning-center.html" data-analytics-project="exceed">
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="2 of 7" href="case-studies/exceed-learning-center.html" data-analytics-project="exceed">
                   <img src="assets/projects/thumbs/exceed.webp" alt="Exceed Learning project preview" loading="lazy" /><b>Exceed Learning</b><small>Client · ongoing care</small>
                 </a>
-                <a class="project-card" role="group" aria-roledescription="slide" aria-label="3 of 8" href="case-studies/clara-health.html" data-analytics-project="clara-health">
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="3 of 7" href="case-studies/clara-health.html" data-analytics-project="clara-health">
                   <img src="assets/projects/thumbs/clara-health.webp" alt="Clara Health project preview" loading="lazy" /><b>Clara Health</b><small>Voice AI health companion</small>
                 </a>
-                <a class="project-card" role="group" aria-roledescription="slide" aria-label="4 of 8" href="case-studies/tawaflick.html" data-analytics-project="tawaflick">
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="4 of 7" href="case-studies/tawaflick.html" data-analytics-project="tawaflick">
                   <img src="assets/projects/thumbs/tawaflick.webp" alt="Tawaflick project preview" loading="lazy" /><b>Tawaflick</b><small>Philippine meme library</small>
                 </a>
-                <a class="project-card" role="group" aria-roledescription="slide" aria-label="5 of 8" href="case-studies/sage-cinema.html" data-analytics-project="sage-cinema">
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="5 of 7" href="case-studies/sage-cinema.html" data-analytics-project="sage-cinema">
                   <img src="assets/projects/thumbs/sage-cinema.webp" alt="Sage Cinema project preview" loading="lazy" /><b>Sage Cinema</b><small>Movie discovery</small>
                 </a>
-                <a class="project-card" role="group" aria-roledescription="slide" aria-label="6 of 8" href="https://bugnaw.lovable.app/" target="_blank" rel="noreferrer" data-analytics-project="bugnaw">
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="6 of 7" href="https://bugnaw.lovable.app/" target="_blank" rel="noreferrer" data-analytics-project="bugnaw">
                   <img src="assets/projects/thumbs/bugnaw.webp" alt="Bugnaw project preview" loading="lazy" /><b>Bugnaw</b><small>Aircon care booking</small>
                 </a>
-                <a class="project-card" role="group" aria-roledescription="slide" aria-label="7 of 8" href="case-studies/cookie-checkpoint.html" data-analytics-project="cookie-checkpoint">
-                  <img src="assets/projects/thumbs/cookie-checkpoint.webp" alt="Cookie Checkpoint project preview" loading="lazy" /><b>Cookie Checkpoint</b><small>On-chain streaks</small>
-                </a>
-                <a class="project-card" role="group" aria-roledescription="slide" aria-label="8 of 8" href="https://unban-discord-now.pages.dev/" target="_blank" rel="noreferrer" data-analytics-project="unban-discord">
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="7 of 7" href="https://unban-discord-now.pages.dev/" target="_blank" rel="noreferrer" data-analytics-project="unban-discord">
                   <img src="assets/projects/thumbs/unban-discord.webp" alt="Unban Discord project preview" loading="lazy" /><b>Unban Discord</b><small>Civic campaign</small>
                 </a>
+                  </div>
+                  <div class="work-controls">
+                    <button class="work-arrow" type="button" data-work-prev aria-label="Previous project"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+                    <div class="work-dots" aria-label="Choose project"></div>
+                    <button class="work-arrow" type="button" data-work-next aria-label="Next project"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+                  </div>
+                  <p class="work-status" aria-live="polite" aria-atomic="true"></p>
+                </div>
+                <aside class="work-mini" aria-label="Project preview">
+                  <div class="work-mini-single">
+                    <div class="work-mini-media">
+                      <img src="assets/projects/thumbs/unbreakable-you.webp" alt="Unbreakable You project preview" />
+                      <span>Mini preview</span>
+                    </div>
+                    <div class="work-mini-copy" aria-live="polite">
+                      <span class="work-mini-label">Selected project</span>
+                      <b class="work-mini-title">Unbreakable You</b>
+                      <p class="work-mini-description">Client · coaching site</p>
+                      <a class="work-mini-link" href="case-studies/unbreakable-you.html">View project <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
+                    </div>
+                  </div>
+                  <div class="work-mini-up-next">
+                    <div class="work-mini-heading">
+                      <span>Up next</span>
+                      <small>From the carousel</small>
+                    </div>
+                    <div class="work-mini-list" aria-live="polite"></div>
+                  </div>
+                </aside>
               </div>
-              <div class="work-controls">
-                <button class="work-arrow" type="button" data-work-prev aria-label="Previous project"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
-                <div class="work-dots" aria-label="Choose project"></div>
-                <button class="work-arrow" type="button" data-work-next aria-label="Next project"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-              </div>
-              <p class="work-status" aria-live="polite" aria-atomic="true"></p>
             </div>
           </div>
         </section>
