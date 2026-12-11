@@ -63,6 +63,63 @@
   });
   paintTheme();
 
+  // Featured work carousel
+  const carousel = document.querySelector('.work-carousel');
+  const track = carousel?.querySelector('.work-track');
+  const slides = [...(carousel?.querySelectorAll('.project-card') ?? [])];
+  const dots = carousel?.querySelector('.work-dots');
+  const status = carousel?.querySelector('.work-status');
+  const previous = carousel?.querySelector('[data-work-prev]');
+  const next = carousel?.querySelector('[data-work-next]');
+  let current = 0;
+  let scrollTimer;
+
+  function goTo(index, announce = true, instant = false) {
+    if (!track || !slides.length) return;
+    current = Math.max(0, Math.min(index, slides.length - 1));
+    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const centeredLeft = slides[current].offsetLeft - (track.clientWidth - slides[current].clientWidth) / 2;
+    track.scrollTo({ left: centeredLeft, behavior: instant || reduceMotion ? 'auto' : 'smooth' });
+    dots?.querySelectorAll('.work-dot').forEach((dot, i) => dot.setAttribute('aria-current', String(i === current)));
+    if (previous) previous.disabled = current === 0;
+    if (next) next.disabled = current === slides.length - 1;
+    if (announce && status) status.textContent = `Project ${current + 1} of ${slides.length}: ${slides[current].querySelector('b')?.textContent}`;
+  }
+
+  if (carousel && track && slides.length && dots) {
+    slides.forEach((_, i) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'work-dot';
+      dot.setAttribute('aria-label', `Show project ${i + 1}`);
+      dot.addEventListener('click', () => goTo(i));
+      dots.append(dot);
+    });
+    previous?.addEventListener('click', () => goTo(current - 1));
+    next?.addEventListener('click', () => goTo(current + 1));
+    track.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        goTo(current + (e.key === 'ArrowRight' ? 1 : -1));
+      } else if (e.key === 'Home' || e.key === 'End') {
+        e.preventDefault();
+        goTo(e.key === 'Home' ? 0 : slides.length - 1);
+      }
+    });
+    track.addEventListener('scroll', () => {
+      clearTimeout(scrollTimer);
+      scrollTimer = setTimeout(() => {
+        const nearest = slides.reduce((best, slide, i) => {
+          const target = slide.offsetLeft - (track.clientWidth - slide.clientWidth) / 2;
+          const bestTarget = slides[best].offsetLeft - (track.clientWidth - slides[best].clientWidth) / 2;
+          return Math.abs(target - track.scrollLeft) < Math.abs(bestTarget - track.scrollLeft) ? i : best;
+        }, 0);
+        if (nearest !== current) goTo(nearest, false, true);
+      }, 80);
+    }, { passive: true });
+    goTo(0, false, true);
+  }
+
   // Toast
   const bar = document.querySelector('#snackbar');
   let barTimer;

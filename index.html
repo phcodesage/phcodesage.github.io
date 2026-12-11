@@ -262,14 +262,14 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;700&display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
-    <link rel="stylesheet" href="styles/paper.css?v=20261122b" />
+    <link rel="stylesheet" href="styles/paper.css?v=20261211a" />
     <script>
       try {
         const theme = localStorage.getItem('phcodesage-theme');
         if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
       } catch {}
     </script>
-    <script src="paper.js?v=20261122b" defer></script>
+    <script src="paper.js?v=20261211a" defer></script>
     <script src="site-analytics.js?v=20261111" defer></script>
   </head>
   <body>
@@ -277,7 +277,7 @@
     <div class="app">
       <header class="topbar">
         <div class="topbar-inner">
-          <a class="logo" href="#home"><i class="bi bi-code-slash" aria-hidden="true"></i>Rechcel Toledo</a>
+          <a class="logo" href="#home"><i class="bi bi-code-slash" aria-hidden="true"></i>phcodesage</a>
           <nav class="tabs" role="tablist" aria-label="Sections">
             <button class="tab" role="tab" data-target="home" aria-controls="home" aria-selected="true"><i class="bi bi-house-door-fill" aria-hidden="true"></i>Home</button>
             <button class="tab" role="tab" data-target="work" aria-controls="work" aria-selected="false"><i class="bi bi-grid-fill" aria-hidden="true"></i>Works</button>
@@ -299,7 +299,7 @@
                 <h1 id="home-title">Rechcel Toledo</h1>
                 <p>Developer ( AI / Web &amp; Mobile / Real-time )</p>
               </div>
-              <img class="avatar" src="assets/rechcel-avatar.webp" alt="Rechcel Toledo" width="100" height="100" />
+              <img class="avatar" src="assets/rechcel-avatar.webp" alt="phcodesage profile" width="100" height="100" />
             </div>
             <div class="section">
               <h2 class="section-title">Work</h2>
@@ -315,31 +315,39 @@
         <section id="work" class="panel" role="tabpanel" aria-labelledby="work-title">
           <div class="col-lg">
             <h2 id="work-title" class="section-title plain">Works</h2>
-            <div class="work-grid">
-              <a class="project-card" href="case-studies/clara-health.html" data-analytics-project="clara-health">
-                <img src="assets/projects/thumbs/clara-health.webp" alt="" loading="lazy" /><b>Clara Health</b><small>Voice AI health companion</small>
-              </a>
-              <a class="project-card" href="case-studies/tawaflick.html" data-analytics-project="tawaflick">
-                <img src="assets/projects/thumbs/tawaflick.webp" alt="" loading="lazy" /><b>Tawaflick</b><small>Philippine meme library</small>
-              </a>
-              <a class="project-card" href="case-studies/sage-cinema.html" data-analytics-project="sage-cinema">
-                <img src="assets/projects/thumbs/sage-cinema.webp" alt="" loading="lazy" /><b>Sage Cinema</b><small>Movie discovery</small>
-              </a>
-              <a class="project-card" href="https://bugnaw.lovable.app/" target="_blank" rel="noreferrer" data-analytics-project="bugnaw">
-                <img src="assets/projects/thumbs/bugnaw.webp" alt="" loading="lazy" /><b>Bugnaw</b><small>Aircon care booking</small>
-              </a>
-              <a class="project-card" href="case-studies/cookie-checkpoint.html" data-analytics-project="cookie-checkpoint">
-                <img src="assets/projects/thumbs/cookie-checkpoint.webp" alt="" loading="lazy" /><b>Cookie Checkpoint</b><small>On-chain streaks</small>
-              </a>
-              <a class="project-card" href="https://unban-discord-now.pages.dev/" target="_blank" rel="noreferrer" data-analytics-project="unban-discord">
-                <img src="assets/projects/thumbs/unban-discord.webp" alt="" loading="lazy" /><b>Unban Discord</b><small>Civic campaign</small>
-              </a>
-              <a class="project-card" href="case-studies/exceed-learning-center.html" data-analytics-project="exceed">
-                <img src="assets/projects/thumbs/exceed.webp" alt="" loading="lazy" /><b>Exceed Learning</b><small>Client · ongoing care</small>
-              </a>
-              <a class="project-card" href="case-studies/unbreakable-you.html" data-analytics-project="unbreakable-you">
-                <img src="assets/projects/thumbs/unbreakable-you.webp" alt="" loading="lazy" /><b>Unbreakable You</b><small>Client · coaching site</small>
-              </a>
+            <div class="work-carousel" role="region" aria-roledescription="carousel" aria-label="Featured work">
+              <div class="work-track" tabindex="0" aria-label="Project slides">
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="1 of 8" href="case-studies/unbreakable-you.html" data-analytics-project="unbreakable-you">
+                  <img src="assets/projects/thumbs/unbreakable-you.webp" alt="Unbreakable You project preview" loading="lazy" /><b>Unbreakable You</b><small>Client · coaching site</small>
+                </a>
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="2 of 8" href="case-studies/exceed-learning-center.html" data-analytics-project="exceed">
+                  <img src="assets/projects/thumbs/exceed.webp" alt="Exceed Learning project preview" loading="lazy" /><b>Exceed Learning</b><small>Client · ongoing care</small>
+                </a>
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="3 of 8" href="case-studies/clara-health.html" data-analytics-project="clara-health">
+                  <img src="assets/projects/thumbs/clara-health.webp" alt="Clara Health project preview" loading="lazy" /><b>Clara Health</b><small>Voice AI health companion</small>
+                </a>
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="4 of 8" href="case-studies/tawaflick.html" data-analytics-project="tawaflick">
+                  <img src="assets/projects/thumbs/tawaflick.webp" alt="Tawaflick project preview" loading="lazy" /><b>Tawaflick</b><small>Philippine meme library</small>
+                </a>
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="5 of 8" href="case-studies/sage-cinema.html" data-analytics-project="sage-cinema">
+                  <img src="assets/projects/thumbs/sage-cinema.webp" alt="Sage Cinema project preview" loading="lazy" /><b>Sage Cinema</b><small>Movie discovery</small>
+                </a>
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="6 of 8" href="https://bugnaw.lovable.app/" target="_blank" rel="noreferrer" data-analytics-project="bugnaw">
+                  <img src="assets/projects/thumbs/bugnaw.webp" alt="Bugnaw project preview" loading="lazy" /><b>Bugnaw</b><small>Aircon care booking</small>
+                </a>
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="7 of 8" href="case-studies/cookie-checkpoint.html" data-analytics-project="cookie-checkpoint">
+                  <img src="assets/projects/thumbs/cookie-checkpoint.webp" alt="Cookie Checkpoint project preview" loading="lazy" /><b>Cookie Checkpoint</b><small>On-chain streaks</small>
+                </a>
+                <a class="project-card" role="group" aria-roledescription="slide" aria-label="8 of 8" href="https://unban-discord-now.pages.dev/" target="_blank" rel="noreferrer" data-analytics-project="unban-discord">
+                  <img src="assets/projects/thumbs/unban-discord.webp" alt="Unban Discord project preview" loading="lazy" /><b>Unban Discord</b><small>Civic campaign</small>
+                </a>
+              </div>
+              <div class="work-controls">
+                <button class="work-arrow" type="button" data-work-prev aria-label="Previous project"><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+                <div class="work-dots" aria-label="Choose project"></div>
+                <button class="work-arrow" type="button" data-work-next aria-label="Next project"><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+              </div>
+              <p class="work-status" aria-live="polite" aria-atomic="true"></p>
             </div>
           </div>
         </section>
