@@ -14,3 +14,22 @@
   });
   update();
 })();
+
+(() => {
+  const toggle = document.querySelector('#theme-toggle');
+  if (!toggle) return;
+  const icon = toggle.querySelector('.bi');
+  function paint() {
+    const dark = document.documentElement.dataset.theme === 'dark';
+    icon.className = `bi ${dark ? 'bi-sun-fill' : 'bi-moon-fill'}`;
+    toggle.setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} theme`);
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#202023' : '#fff9f5');
+  }
+  toggle.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('phcodesage-theme', next); } catch {}
+    paint();
+  });
+  paint();
+})();
