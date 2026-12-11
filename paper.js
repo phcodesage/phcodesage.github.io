@@ -53,15 +53,36 @@
     const dark = document.documentElement.dataset.theme === 'dark';
     if (icon) icon.className = `bi ${dark ? 'bi-sun-fill' : 'bi-moon-fill'}`;
     toggle?.setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} theme`);
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#202023' : '#f0e7db');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#202023' : '#fff9f5');
   }
   toggle?.addEventListener('click', () => {
     const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    const rect = toggle.getBoundingClientRect();
+    const x = rect.left + rect.width / 2;
+    const y = rect.top + rect.height / 2;
+    const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
     document.documentElement.dataset.theme = next;
     try { localStorage.setItem('phcodesage-theme', next); } catch {}
     paintTheme();
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const wave = document.createElement('span');
+    wave.className = 'theme-wave';
+    wave.style.setProperty('--theme-wave-x', `${x}px`);
+    wave.style.setProperty('--theme-wave-y', `${y}px`);
+    wave.style.setProperty('--theme-wave-size', `${radius * 2}px`);
+    wave.style.background = next === 'dark' ? '#202023' : '#fff9f5';
+    document.body.append(wave);
+    wave.addEventListener('animationend', () => wave.remove(), { once: true });
   });
   paintTheme();
+
+  const avatarWrap = document.querySelector('.avatar-wrap');
+  if (avatarWrap) {
+    setTimeout(() => {
+      avatarWrap.classList.add('waving');
+      setTimeout(() => avatarWrap.classList.remove('waving'), 3400);
+    }, 3000);
+  }
 
   // Featured work carousel
   const viewer = document.querySelector('.work-viewer');
@@ -81,6 +102,8 @@
   const miniList = document.querySelector('.work-mini-list');
   let current = 0;
   let scrollTimer;
+  let scrollResetTimer;
+  let programmaticScroll = false;
 
   function updateMini(slide) {
     if (!slide) return;
@@ -146,14 +169,21 @@
 
   function goTo(index, announce = true, instant = false) {
     if (!track || !slides.length) return;
-    current = Math.max(0, Math.min(index, slides.length - 1));
+    current = ((index % slides.length) + slides.length) % slides.length;
     const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const instantScroll = instant || reduceMotion;
     const centeredLeft = slides[current].offsetLeft - (track.clientWidth - slides[current].clientWidth) / 2;
-    track.scrollTo({ left: centeredLeft, behavior: instant || reduceMotion ? 'auto' : 'smooth' });
+    clearTimeout(scrollTimer);
+    clearTimeout(scrollResetTimer);
+    programmaticScroll = true;
+    track.scrollTo({ left: centeredLeft, behavior: instantScroll ? 'auto' : 'smooth' });
+    scrollResetTimer = setTimeout(() => {
+      programmaticScroll = false;
+    }, instantScroll ? 120 : 650);
     selectSlide(slides[current]);
     dots?.querySelectorAll('.work-dot').forEach((dot, i) => dot.setAttribute('aria-current', String(i === current)));
-    if (previous) previous.disabled = current === 0;
-    if (next) next.disabled = current === slides.length - 1;
+    if (previous) previous.disabled = false;
+    if (next) next.disabled = false;
     if (announce && status) status.textContent = `Project ${current + 1} of ${slides.length}: ${slides[current].querySelector('b')?.textContent}`;
   }
 
@@ -180,6 +210,7 @@
       }
     });
     track.addEventListener('scroll', () => {
+      if (programmaticScroll) return;
       clearTimeout(scrollTimer);
       scrollTimer = setTimeout(() => {
         const nearest = slides.reduce((best, slide, i) => {

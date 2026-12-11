@@ -17,7 +17,7 @@
     <meta name="geo.placename" content="Davao City, Philippines" />
     <meta name="geo.position" content="7.0707;125.6087" />
     <meta name="ICBM" content="7.0707, 125.6087" />
-    <meta name="theme-color" content="#f0e7db" />
+    <meta name="theme-color" content="#fff9f5" />
     <title>Rechcel Toledo (phcodesage) — AI Developer &amp; Software Developer in the Philippines</title>
     <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png?v=20261018b" />
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=20261018b" />
@@ -256,14 +256,18 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;700&display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
-    <link rel="stylesheet" href="styles/paper.css?v=20261211g" />
+    <link rel="stylesheet" href="styles/paper.css?v=20261211q" />
+    <link rel="stylesheet" href="profile-story.css?v=20261211e" />
+    <link rel="stylesheet" href="jovani.css?v=20261211c" />
     <script>
       try {
         const theme = localStorage.getItem('phcodesage-theme');
         if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
       } catch {}
     </script>
-    <script src="paper.js?v=20261211d" defer></script>
+    <script src="paper.js?v=20261211i" defer></script>
+    <script src="profile-story.js?v=20261211b" defer></script>
+    <script src="jovani.js?v=20261211a" defer></script>
     <script src="site-analytics.js?v=20261111" defer></script>
   </head>
   <body>
@@ -293,7 +297,9 @@
                 <h1 id="home-title">Rechcel Toledo</h1>
                 <p>Developer ( AI / Web &amp; Mobile / Real-time )</p>
               </div>
-              <img class="avatar" src="assets/rechcel-avatar.webp" alt="phcodesage profile" width="100" height="100" />
+              <button id="profile-story-trigger" class="avatar-wrap" type="button" aria-label="View Rechcel's Instagram-style story" aria-controls="profile-story" aria-expanded="false">
+                <img class="avatar" src="assets/rechcel-profile.webp?v=20261211a" alt="Rechcel Toledo profile" width="100" height="100" />
+              </button>
             </div>
             <div class="section">
               <h2 class="section-title">Work</h2>
@@ -461,6 +467,54 @@
           </div>
         </section>
       </main>
+    </div>
+    <div id="profile-story" class="profile-story" role="dialog" aria-modal="true" aria-labelledby="story-title" hidden>
+      <div class="story-viewer">
+        <div class="story-progress" aria-hidden="true"></div>
+        <header class="story-header">
+          <img src="assets/rechcel-profile.webp?v=20261211a" alt="" />
+          <div class="story-header-copy"><b id="story-title">phcodesage</b><span id="story-counter">1 / 9</span></div>
+          <button id="story-close" class="story-close" type="button" aria-label="Close story"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+        </header>
+        <div class="story-stage">
+          <img id="story-image" src="assets/about/rechcel-at-a-restaurant-640.webp" alt="Rechcel at a restaurant" />
+          <button class="story-nav previous" type="button" aria-label="Previous story"></button>
+          <button class="story-nav next" type="button" aria-label="Next story"></button>
+          <div class="story-reaction-burst" aria-hidden="true"></div>
+        </div>
+        <div id="story-caption" class="story-caption" aria-live="polite">A quiet moment at a restaurant.</div>
+        <div class="story-reactions" role="group" aria-label="React to this story">
+          <button type="button" data-story-reaction="love" aria-label="Love reaction" aria-pressed="false">❤️</button>
+          <button type="button" data-story-reaction="laugh" aria-label="Laugh reaction" aria-pressed="false">😂</button>
+          <button type="button" data-story-reaction="wow" aria-label="Wow reaction" aria-pressed="false">😮</button>
+          <button type="button" data-story-reaction="fire" aria-label="Fire reaction" aria-pressed="false">🔥</button>
+          <button type="button" data-story-reaction="like" aria-label="Like reaction" aria-pressed="false">👍</button>
+          <span class="story-reaction-status" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+    <div class="jovani-widget">
+      <button id="jovani-toggle" class="jovani-toggle" type="button" aria-label="Open Jovani chatbot" aria-controls="jovani-panel" aria-expanded="false"><i class="bi bi-chat-heart-fill" aria-hidden="true"></i></button>
+      <section id="jovani-panel" class="jovani-panel" role="dialog" aria-modal="false" aria-labelledby="jovani-title" hidden>
+        <header class="jovani-header">
+          <div class="jovani-avatar" aria-hidden="true"><i class="bi bi-heart-fill"></i></div>
+          <div class="jovani-heading"><b id="jovani-title">Jovani</b><small>Rechcel's childhood dog</small></div>
+          <button id="jovani-close" class="jovani-close" type="button" aria-label="Close Jovani chatbot"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
+        </header>
+        <div id="jovani-messages" class="jovani-messages" role="log" aria-live="polite" aria-relevant="additions">
+          <div class="jovani-message bot">Hi! I'm Jovani, Rechcel's childhood dog. Ask me about his work, projects, services, schedule, or contact details.</div>
+        </div>
+        <div class="jovani-suggestions" aria-label="Suggested questions">
+          <button type="button" data-jovani-prompt="What services do you offer?">Services</button>
+          <button type="button" data-jovani-prompt="What is your schedule?">Schedule</button>
+          <button type="button" data-jovani-prompt="What projects have you built?">Projects</button>
+          <button type="button" data-jovani-prompt="How can I contact Rechcel?">Contact</button>
+        </div>
+        <form id="jovani-form" class="jovani-form">
+          <input id="jovani-input" type="text" maxlength="240" required placeholder="Ask Jovani..." aria-label="Ask Jovani" autocomplete="off" />
+          <button type="submit" aria-label="Send message"><i class="bi bi-send-fill" aria-hidden="true"></i></button>
+        </form>
+      </section>
     </div>
     <div id="snackbar" class="snackbar" role="status" aria-live="polite"></div>
   </body>
