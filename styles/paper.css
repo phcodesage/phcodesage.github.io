@@ -223,7 +223,6 @@ a:hover { text-decoration: underline; color: var(--link); }
   padding: 4px;
   box-shadow: 0 0 0 2px var(--avatar-ring);
   appearance: none;
-  cursor: pointer;
 }
 .avatar-wrap:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
 .avatar {
@@ -506,6 +505,22 @@ a:hover { text-decoration: underline; color: var(--link); }
 .work-viewer[data-view="list"] .project-card img { margin: 0; }
 .work-viewer[data-view="list"] .project-card b { font-size: 20px; }
 .work-viewer[data-view="list"] .project-card small { font-size: 14px; }
+
+/* Single-column work grid, card links */
+.work-layout.single { grid-template-columns: minmax(0, 1fr); }
+.project-main { display: block; color: var(--ink); }
+.project-main:hover { color: var(--ink); text-decoration: none; }
+.project-main:hover b { color: var(--link); }
+.project-links { display: block; margin-top: 6px; font-size: 14px; color: var(--muted); }
+.project-links a { font-weight: 700; }
+.project-links .bi { font-size: 12px; }
+
+/* ---------- Services ---------- */
+.services { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; }
+.services li { padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--box); }
+.services b { display: block; font-weight: 700; }
+.services span { display: block; color: var(--muted); font-size: 14px; line-height: 1.35; }
+@media (max-width: 560px) { .services { grid-template-columns: 1fr; } }
 
 /* ---------- Lab ---------- */
 .lab-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; }
