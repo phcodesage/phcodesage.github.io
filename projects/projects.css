@@ -1,0 +1,24 @@
+/* Project landing pages: extras on top of case-studies/styles.css */
+.code { margin: 12px 0 0; padding: 16px 18px; border-radius: 14px; background: #1f2933; color: #f5f7f6; font-size: 0.9rem; line-height: 1.6; overflow-x: auto; }
+.code code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; }
+.panel .note { margin-top: 12px; font-size: 0.95rem; }
+.panel b { color: var(--ink); }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0 0 8px; }
+.step { border: 1px solid var(--line); border-radius: 18px; background: var(--surface); padding: 24px; }
+.step b { display: block; font-family: "Nunito", sans-serif; font-size: 1.25rem; margin: 10px 0 4px; }
+.step p { margin: 0; color: var(--muted); }
+.step-num { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--orange); color: #fff; font-weight: 800; }
+.cta { margin: 0 0 48px; padding: 36px; border-radius: 24px; background: var(--teal-soft); text-align: center; }
+.cta h2 { font-size: 1.75rem; margin-bottom: 8px; }
+.cta p { color: var(--muted); max-width: 620px; margin: 0 auto 18px; }
+.cta .button { border-color: var(--teal); background: var(--teal); color: #fff; }
+.cta .button:hover { background: var(--teal-dark); }
+.hub { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding: 16px 0 56px; }
+.hub-card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); padding: 14px; color: var(--ink); text-decoration: none; box-shadow: 0 8px 24px rgba(31, 105, 104, 0.06); transition: transform 0.2s ease; }
+.hub-card:hover { transform: translateY(-3px); color: var(--ink); }
+.hub-card img, .hub-mark { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border-radius: 12px; margin-bottom: 12px; }
+.hub-mark { display: grid; place-items: center; background: var(--teal); color: var(--amber); font-family: "Nunito", sans-serif; font-weight: 800; font-size: 3.5rem; }
+.hub-card b { font-family: "Nunito", sans-serif; font-size: 1.25rem; }
+.hub-card small { color: var(--muted); font-size: 0.95rem; }
+@media (max-width: 900px) { .hub { grid-template-columns: repeat(2, minmax(0, 1fr)); } .steps { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .hub { grid-template-columns: 1fr; } .cta { padding: 24px; } }

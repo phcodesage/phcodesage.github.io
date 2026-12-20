@@ -673,3 +673,4 @@ a:hover { text-decoration: underline; color: var(--link); }
 .lab-tag .bi { font-size: 10px; }
 .lab-subtitle { font-family: var(--heading); font-weight: 700; font-size: 17px; margin: 0 0 8px; }
 @media (max-width: 640px) { .lab-showcase { grid-template-columns: 1fr; } }
+.lab-all { text-align: center; margin: -12px 0 24px; font-weight: 600; }
