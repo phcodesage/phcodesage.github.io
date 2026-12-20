@@ -27,8 +27,6 @@ The personal gallery in About contains nine photos in `assets/about/`. Full-size
 
 ## Also in the portfolio
 
-- docX — a browser word processor with a Rust/WebAssembly .docx engine, comments, suggestions and live co-editing (private repo).
-- Lanternline — a classic-style messenger in Rust with chat, groups and voice calls (private repo).
 - [Chunk Icons](https://github.com/phcodesage/chunk-icons) — open-source animated blocky icons for React, Vue, Svelte and the web.
 
 - [Jinjalume](https://phcodesage.github.io/jinjalume/) — open-source Tailwind UI components for Flask, Jinja, and Python web apps.
