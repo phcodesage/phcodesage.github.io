@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="robots" content="noindex">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation | Beamly⚡</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Secure, serverless peer-to-peer file transfer directly in your browser. No registration, no storage limits, files never touch the server. Powered by WebRTC.">
+    <meta name="keywords" content="webrtc, file transfer, peer-to-peer, p2p, web socket, flask, tailwindcss, neo brutalism">
+    <meta name="author" content="Beamly Open Source Community">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Beamly - Peer-to-Peer File Transfer">
+    <meta property="og:description" content="Secure, serverless peer-to-peer file transfer directly in your browser. No registration, no storage limits, files never touch the server. Powered by WebRTC.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Favicons -->
+    <link rel="shortcut icon" href="static/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="static/favicon.png" type="image/png" sizes="32x32">
+
+    <!-- Compiled Tailwind CSS -->
+    <link rel="stylesheet" href="static/css/style.css">
+    
+    <!-- Socket.IO Client -->
+    
+    
+
+    
+    
+</head>
+<body class="bg-neoYellow min-h-screen flex flex-col transition-colors duration-200">
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-50 border-b-3 border-neoBlack bg-neoWhite py-4 px-6 md:px-12 flex justify-between items-center select-none shadow-[0_3px_0_0_#000]">
+        <a href="#" class="flex items-center gap-3 group focus-visible:outline-none">
+            <div class="bg-neoPink text-neoWhite border-3 border-neoBlack px-3 py-1 font-black text-2xl tracking-tighter shadow-neo-sm transform group-hover:-translate-y-0.5 group-hover:-translate-x-0.5 group-hover:shadow-neo transition-all duration-100">
+                BEAMLY⚡
+            </div>
+            <span class="font-extrabold text-xl tracking-tight hidden sm:inline">P2P TRANSFER</span>
+        </a>
+        
+        <div class="flex items-center gap-4">
+            <a href="https://github.com/phcodesage/beamly" target="_blank" rel="noopener noreferrer" class="btn-neo-white btn-neo flex items-center gap-2 py-1.5 px-3.5 text-sm">
+                <!-- GitHub Icon -->
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482C19.138 20.193 22 16.44 22 12.017 22 6.484 17.522 2 12 2z" />
+                </svg>
+                <span class="hidden md:inline font-bold">GitHub</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow flex flex-col p-6 md:p-12 max-w-7xl mx-auto w-full">
+        
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 py-4">
+    
+    <!-- Left Column: Navigation Index -->
+    <nav class="lg:col-span-3 flex flex-col gap-3 lg:sticky lg:top-24 h-fit select-none">
+        <h2 class="text-xl font-black uppercase border-b-3 border-neoBlack pb-2 mb-2">Docs Index</h2>
+        <a href="#overview" class="btn-neo-white btn-neo text-left font-bold py-2 px-4 text-sm hover:bg-neoYellow">
+            ⚡ OVERVIEW
+        </a>
+        <a href="#how-it-works" class="btn-neo-white btn-neo text-left font-bold py-2 px-4 text-sm hover:bg-neoYellow">
+            📖 HOW TO USE
+        </a>
+        <a href="#webrtc-signaling" class="btn-neo-white btn-neo text-left font-bold py-2 px-4 text-sm hover:bg-neoYellow">
+            🤝 WEBRTC SIGNALING
+        </a>
+        <a href="#chunking-backpressure" class="btn-neo-white btn-neo text-left font-bold py-2 px-4 text-sm hover:bg-neoYellow">
+            📦 CHUNKING & BUFFERING
+        </a>
+        <a href="#security-privacy" class="btn-neo-white btn-neo text-left font-bold py-2 px-4 text-sm hover:bg-neoYellow">
+            🔒 SECURITY & PRIVACY
+        </a>
+        <a href="#developer-setup" class="btn-neo-white btn-neo text-left font-bold py-2 px-4 text-sm hover:bg-neoYellow">
+            🛠️ DEVELOPER SETUP
+        </a>
+    </nav>
+
+    <!-- Right Column: Reading Panels -->
+    <div class="lg:col-span-9 flex flex-col gap-8 scroll-smooth">
+        
+        <!-- Overview Section -->
+        <section id="overview" class="card-neo bg-neoWhite flex flex-col gap-4">
+            <h1 class="text-4xl font-black uppercase border-b-3 border-neoBlack pb-2">Overview</h1>
+            <p class="font-semibold text-gray-700 leading-relaxed">
+                Beamly is a modern, production-quality peer-to-peer file transfer example. By utilizing browser-native WebRTC standards, Beamly achieves true browser-to-browser transfers:
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-2">
+                <div class="border-3 border-neoBlack p-4 bg-neoYellow shadow-neo-sm font-bold">
+                    <p class="font-black text-lg mb-1 uppercase">100% Serverless Payloads</p>
+                    <p class="text-sm text-gray-800">Your files are never uploaded, cached, or buffered on the backend server. They stream directly from disk to disk.</p>
+                </div>
+                <div class="border-3 border-neoBlack p-4 bg-neoBlue shadow-neo-sm font-bold">
+                    <p class="font-black text-lg mb-1 uppercase">Mandatory Encryption</p>
+                    <p class="text-sm text-gray-800">All data streams are encrypted out-of-band using DTLS-SRTP, rendering payloads unreadable to middleboxes or hosting routers.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it Works Section -->
+        <section id="how-it-works" class="card-neo bg-neoWhite flex flex-col gap-4">
+            <h2 class="text-3xl font-black uppercase border-b-3 border-neoBlack pb-2">How to Use Beamly</h2>
+            <ol class="flex flex-col gap-4 font-semibold text-gray-700 list-decimal pl-5">
+                <li>
+                    <strong class="text-neoBlack uppercase">Create a Room</strong>: Click the 
+                    <span class="bg-neoPink text-neoWhite px-2 py-0.5 border-2 border-neoBlack text-xs font-black">CREATE TRANSFER ROOM</span> 
+                    button on the landing page to initialize a single-use room.
+                </li>
+                <li>
+                    <strong class="text-neoBlack uppercase">Connect Devices</strong>: Share the generated room link or scan the dynamic SVG QR code on a second browser (e.g. your phone).
+                </li>
+                <li>
+                    <strong class="text-neoBlack uppercase">Queue and Transfer</strong>: Once the connection state shifts to <span class="bg-neoGreen text-neoBlack px-2 py-0.5 border-2 border-neoBlack text-xs font-black">CONNECTED</span>, drag-drop files or paste screenshots directly from your clipboard.
+                </li>
+                <li>
+                    <strong class="text-neoBlack uppercase">Save Files</strong>: The receiver will dynamically reconstruct incoming chunks in the background and reveal a yellow <span class="bg-neoYellow text-neoBlack px-2 py-0.5 border-2 border-neoBlack text-xs font-black">Save</span> button to download the file locally.
+                </li>
+            </ol>
+        </section>
+
+        <!-- WebRTC Signaling Section -->
+        <section id="webrtc-signaling" class="card-neo bg-neoWhite flex flex-col gap-4">
+            <h2 class="text-3xl font-black uppercase border-b-3 border-neoBlack pb-2">WebRTC & Signaling</h2>
+            <p class="font-semibold text-gray-700 leading-relaxed">
+                Before two browsers can stream data directly, they must coordinate how to reach each other. This is the only responsibility of the Flask server, which coordinates signaling events using <strong>Socket.IO</strong>:
+            </p>
+            <div class="border-3 border-neoBlack bg-gray-50 p-4 font-mono text-xs overflow-x-auto">
+                <p class="font-bold text-neoPink">// Signaling lifecycle handshake stages:</p>
+                <p class="mt-2">1. Client A joins room -> server assigns role "initiator"</p>
+                <p>2. Client B joins room -> server assigns role "joiner"</p>
+                <p>3. Server broadcasts "peer_joined" to Client A</p>
+                <p>4. Client A creates RTCPeerConnection, mounts DataChannel, creates SDP offer</p>
+                <p>5. Client A sends SDP offer to Server -> Server relays to Client B</p>
+                <p>6. Client B receives offer, applies it, creates SDP answer -> Server relays to Client A</p>
+                <p>7. Both exchange ICE Candidates locally gathered via STUN servers to complete routing path</p>
+            </div>
+            <div class="bg-neoYellow border-3 border-neoBlack p-4 font-bold text-sm shadow-neo-sm">
+                💡 <strong>ICE Candidate Queueing</strong>: To prevent race conditions, incoming ICE candidates received before the remote session description is fully configured are buffered in an array and flushed immediately after description binding completes.
+            </div>
+        </section>
+
+        <!-- Chunking & Backpressure Section -->
+        <section id="chunking-backpressure" class="card-neo bg-neoWhite flex flex-col gap-4">
+            <h2 class="text-3xl font-black uppercase border-b-3 border-neoBlack pb-2">Chunking & Backpressure</h2>
+            <p class="font-semibold text-gray-700 leading-relaxed">
+                WebRTC data channels work best when files are split into small, manageable chunks rather than sent as one large buffer. Beamly divides files into **64 KiB chunks** on-the-fly.
+            </p>
+            <h3 class="text-lg font-black uppercase">Solving Buffer Overflows (Backpressure)</h3>
+            <p class="font-semibold text-gray-700 leading-relaxed">
+                Browsers queue outgoing messages in an internal buffer. If a file is loaded and sent too fast, the socket buffer overflows, causing connection dropouts. Beamly implements a high/low water backpressure listener:
+            </p>
+            <div class="border-3 border-neoBlack bg-gray-50 p-4 font-mono text-xs overflow-x-auto">
+                <p class="text-gray-500">// Backpressure monitoring flow inside sender.js</p>
+                <p>const HIGH_WATER_MARK = 1 * 1024 * 1024; // 1 MiB</p>
+                <p>const LOW_WATER_MARK = 64 * 1024; // 64 KiB</p>
+                <p class="mt-2">while (offset < file.size) {</p>
+                <p>&nbsp;&nbsp;if (channel.bufferedAmount > HIGH_WATER_MARK) {</p>
+                <p class="text-neoPink">&nbsp;&nbsp;&nbsp;&nbsp;// Buffer full. Await the low water event listener before proceeding!</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;await new Promise(resolve => {</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;channel.addEventListener('bufferedamountlow', resolve, { once: true });</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;});</p>
+                <p>&nbsp;&nbsp;}</p>
+                <p>&nbsp;&nbsp;// Slice and send next chunk...</p>
+                <p>}</p>
+            </div>
+        </section>
+
+        <!-- Security & Privacy Section -->
+        <section id="security-privacy" class="card-neo bg-neoWhite flex flex-col gap-4">
+            <h2 class="text-3xl font-black uppercase border-b-3 border-neoBlack pb-2">Security & Privacy</h2>
+            <p class="font-semibold text-gray-700 leading-relaxed">
+                Privacy is a first-class citizen in Beamly's design:
+            </p>
+            <ul class="flex flex-col gap-2 font-bold text-gray-800 list-disc pl-5">
+                <li><strong class="uppercase text-neoBlack">No Logs</strong>: No databases store transfer transactions. Session logs are transient inside server console memories.</li>
+                <li><strong class="uppercase text-neoBlack">Ephemeral Rooms</strong>: Active room keys are deleted from memory the second both devices close the browser window.</li>
+                <li><strong class="uppercase text-neoBlack">Out-of-Band Keys</strong>: WebRTC keys are negotiated directly between endpoints, ensuring intermediate proxies cannot inspect payloads.</li>
+                <li><strong class="uppercase text-neoBlack">XSS / Path Traversal Protections</strong>: Filenames are sanitized on the receiver end using regex filters to strip directory traversal injections (`../`).</li>
+            </ul>
+        </section>
+
+        <!-- Developer Setup Section -->
+        <section id="developer-setup" class="card-neo bg-neoWhite flex flex-col gap-4">
+            <h2 class="text-3xl font-black uppercase border-b-3 border-neoBlack pb-2">Developer Setup</h2>
+            <p class="font-semibold text-gray-700 leading-relaxed">
+                If you are running the project locally or preparing to contribute, execute the following commands:
+            </p>
+            <div class="border-3 border-neoBlack bg-gray-50 p-4 font-mono text-xs overflow-x-auto">
+                <p class="text-gray-500"># 1. Clone and enter directory</p>
+                <p>git clone git@github.com:phcodesage/beamly.git</p>
+                <p>cd beamly</p>
+                <p class="mt-2 text-gray-500"># 2. Build Tailwind CSS files</p>
+                <p>npm install</p>
+                <p>npm run build:css</p>
+                <p class="mt-2 text-gray-500"># 3. Create virtual environment and install packages</p>
+                <p>python3.11 -m venv venv</p>
+                <p>source venv/bin/activate</p>
+                <p>pip install -r requirements.txt</p>
+                <p class="mt-2 text-gray-500"># 4. Launch the application</p>
+                <p>python run.py</p>
+            </div>
+            <p class="font-semibold text-gray-700">
+                For contribution guidelines and PR structures, check out our <a href="/contributing" class="underline hover:text-neoPink text-neoBlack font-black">CONTRIBUTING.md</a> file.
+            </p>
+        </section>
+
+    </div>
+</div>
+
+    </main>
+
+    <!-- Global Neo-Brutalist Toast Notification Container -->
+    <div id="toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col gap-3 max-w-sm w-full"></div>
+
+    <!-- Footer -->
+    <footer class="border-t-3 border-neoBlack bg-neoWhite py-6 px-6 md:px-12 flex flex-col md:flex-row justify-between items-center select-none shadow-[0_-3px_0_0_#000] mt-auto">
+        <div class="font-extrabold text-sm mb-4 md:mb-0">
+            © 2026 BEAMLY. OPEN-SOURCE UNDER THE MIT LICENSE.
+        </div>
+        <div class="flex gap-6 font-bold text-sm">
+            <a href="https://github.com/phcodesage/beamly/blob/main/CONTRIBUTING.md" class="hover:underline hover:text-neoPink decoration-2">CONTRIBUTING</a>
+            <a href="https://github.com/phcodesage/beamly/blob/main/LICENSE" class="hover:underline hover:text-neoPink decoration-2">LICENSE</a>
+            <a href="#" class="hover:underline hover:text-neoPink decoration-2">DOCUMENTATION</a>
+        </div>
+    </footer>
+
+    
+
+
+</body>
+</html>
