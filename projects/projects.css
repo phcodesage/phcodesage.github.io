@@ -16,7 +16,7 @@
 .hub { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding: 16px 0 56px; }
 .hub-card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); padding: 14px; color: var(--ink); text-decoration: none; box-shadow: 0 8px 24px rgba(31, 105, 104, 0.06); transition: transform 0.2s ease; }
 .hub-card:hover { transform: translateY(-3px); color: var(--ink); }
-.hub-card img, .hub-mark { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border-radius: 12px; margin-bottom: 12px; }
+.hub-card img, .hub-mark { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border-radius: 12px; margin-bottom: 12px; }
 .hub-mark { display: grid; place-items: center; background: var(--teal); color: var(--amber); font-family: "Nunito", sans-serif; font-weight: 800; font-size: 3.5rem; }
 .hub-card b { font-family: "Nunito", sans-serif; font-size: 1.25rem; }
 .hub-card small { color: var(--muted); font-size: 0.95rem; }
