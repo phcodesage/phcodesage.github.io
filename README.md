@@ -27,15 +27,17 @@ The personal gallery in About contains nine photos in `assets/about/`. Full-size
 
 ## Also in the portfolio
 
+- docX — a browser word processor with a Rust/WebAssembly .docx engine, comments, suggestions and live co-editing (private repo).
+- Lanternline — a classic-style messenger in Rust with chat, groups and voice calls (private repo).
+- [Chunk Icons](https://github.com/phcodesage/chunk-icons) — open-source animated blocky icons for React, Vue, Svelte and the web.
+
 - [Jinjalume](https://phcodesage.github.io/jinjalume/) — open-source Tailwind UI components for Flask, Jinja, and Python web apps.
-- [yawp](https://github.com/phcodesage/yawp) — a private, fully local macOS dictation tool built in Swift.
 - [IssueAnvil](https://github.com/phcodesage/issueanvil) — a deterministic Rust CLI and GitHub Action for project housekeeping.
 - [SwiftPOS](https://github.com/phcodesage/Swift-Pos) — a browser-based point-of-sale system for small Philippine stores.
 - [SageMovies TUI](https://github.com/phcodesage/sagemovies-tui) — a keyboard-first Rust terminal interface for movies and series.
 - [Virex](https://github.com/phcodesage/Virex) — a native macOS writing assistant built with Rust, Tauri, and SolidJS.
 - [Beamly](https://github.com/phcodesage/beamly) — an end-to-end encrypted peer-to-peer file transfer app.
 - [CodeSage Orchestrator](https://github.com/phcodesage/codesage-orchestrator) — a multi-agent Codex workflow with bounded roles and verification.
-- [RemoteX](https://github.com/phcodesage/remoteX) — an attended remote-support foundation using Python, FastAPI, PySide6, and WebRTC.
 - [Sage Movies source](https://github.com/phcodesage/sage_movies) — the open-source movie platform behind Sage Cinema.
 
 ## Clients & stewardship
@@ -52,7 +54,7 @@ The personal gallery in About contains nine photos in `assets/about/`. Full-size
 The experience section on the site is based on the public history in [portfolioV2](https://github.com/phcodesage/portfolioV2):
 
 - **Onlinejobs.ph** (Aug 2023 — Present) — Software Developer, building real-time communication systems with Flask, WebRTC, and WebSockets.
-- **Udemy** (Jun — Aug 2023) — Web Development Instructor, creating practical front-end and back-end courses.
+- **Udemy** (Jun — Aug 2023) — Web Development Instructor and course creator for WAMM Marketing, creating practical front-end and back-end courses.
 - **Purple Roof** (March — May 2023) — Junior Frontend Developer, contributing to mortgage platform features.
 - **Rooche Digital** (Dec 2022 — Mar 2023) — Backend Python Developer, developing and maintaining ecommerce APIs.
 
@@ -87,7 +89,6 @@ flowchart LR
     M --> M2[Unbreakable You]
     P --> P3[SwiftPOS]
     P --> P4[Beamly]
-    O --> O2[yawp]
     O --> O3[Virex]
     O --> O4[IssueAnvil]
 ```
