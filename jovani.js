@@ -42,7 +42,7 @@
     },
     {
       keywords: ['rate', 'rates', 'price', 'pricing', 'cost', 'quote'],
-      answer: "Project rates depend on scope, timeline, and required integrations. Send a short project brief and preferred schedule to receive a tailored quote.",
+      answer: "Rechcel has fixed-price packages: a quick fix from $49, a speed and mobile tune-up from $149, an AI chatbot add-on from $299, and a website redesign from $599. Bigger apps and AI builds are quoted per project. Send your website link and what you need for a free fixed quote within 24 hours.",
     },
     {
       keywords: ['location', 'where', 'davao', 'philippines'],
