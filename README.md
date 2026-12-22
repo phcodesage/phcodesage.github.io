@@ -27,6 +27,7 @@ The personal gallery in About contains nine photos in `assets/about/`. Full-size
 
 ## Also in the portfolio
 
+- [Plow Night](https://phcodesage.github.io/plow-night/) — a free 3D snowplow game with 100 levels, built with Three.js. [Play it](https://w.run/groovymarlin440/plow-night).
 - [Chunk Icons](https://github.com/phcodesage/chunk-icons) — open-source animated blocky icons for React, Vue, Svelte and the web.
 
 - [Jinjalume](https://phcodesage.github.io/jinjalume/) — open-source Tailwind UI components for Flask, Jinja, and Python web apps.

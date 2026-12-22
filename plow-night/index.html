@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Plow Night: a free 3D snowplow game by Rechcel Toledo (phcodesage)</title>
+    <meta name="description" content="Drive a snowplow through a buried town, dig up lost things and find out what is sleeping under the snow. 100 levels, 16 vehicles, free in your browser on phone and desktop." />
+    <link rel="canonical" href="https://phcodesage.github.io/plow-night/" />
+    <meta name="theme-color" content="#14163a" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Plow Night" />
+    <meta property="og:title" content="Plow Night: something is under the snow" />
+    <meta property="og:description" content="A free 3D snowplow game. 100 levels, 16 vehicles, no download." />
+    <meta property="og:url" content="https://phcodesage.github.io/plow-night/" />
+    <meta property="og:image" content="https://phcodesage.github.io/plow-night/assets/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
+    <meta property="og:image:alt" content="Plow Night title screen: an orange snowplow in a snowy town at night" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@phcodesage" />
+    <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Bowlby+One&display=swap" />
+    <link rel="stylesheet" href="plow.css?v=20261222a" />
+    <script src="../site-analytics.js?v=20261111" defer></script>
+    <script src="plow.js?v=20261222a" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Plow Night",
+        "url": "https://phcodesage.github.io/plow-night/",
+        "image": "https://phcodesage.github.io/plow-night/assets/share.jpg",
+        "description": "Drive a snowplow through a buried town, dig up lost things, upgrade your truck and find out what is sleeping under the snow.",
+        "genre": ["Driving", "Cozy", "Mystery"],
+        "gamePlatform": "Web browser",
+        "applicationCategory": "Game",
+        "operatingSystem": "Any",
+        "playMode": "SinglePlayer",
+        "datePublished": "2026-12-22",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://w.run/groovymarlin440/plow-night" },
+        "author": { "@type": "Person", "@id": "https://phcodesage.github.io/#rechcel-toledo", "name": "Rechcel Toledo", "alternateName": "phcodesage", "url": "https://phcodesage.github.io/" }
+      }
+    </script>
+  </head>
+  <body data-analytics-project="plow-night">
+    <a class="skip" href="#main">Skip to the game</a>
+
+    <header class="bar">
+      <a class="bar-mark" href="#top" aria-label="Plow Night, top of page"><span>Plow</span> <span>Night</span></a>
+      <nav aria-label="Page">
+        <a class="bar-link" href="#shift">The game</a>
+        <a class="bar-link" href="#garage">Garage</a>
+        <a class="bar-link" href="#controls">Controls</a>
+        <a class="bar-play" href="https://w.run/groovymarlin440/plow-night" target="_blank" rel="noopener">Play</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <h1><span>Plow</span><span>Night</span></h1>
+          <p class="tagline">Something is under the snow.</p>
+          <p class="lead">Drive a snowplow through a buried town. Dig up what people lost, build a better truck, and find out what has been sleeping down there.</p>
+          <a class="play" href="https://w.run/groovymarlin440/plow-night" target="_blank" rel="noopener"><span>Play free</span></a>
+          <p class="fine">Runs in your browser on phone and desktop. Opens on RUN.world.</p>
+        </div>
+
+        <div class="lot" id="lot">
+          <svg class="under" viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="hide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fae97" /><stop offset="1" stop-color="#23705f" /></linearGradient>
+              <radialGradient id="iris"><stop offset="0" stop-color="#ffd65a" /><stop offset="1" stop-color="#f08a12" /></radialGradient>
+            </defs>
+            <rect width="800" height="640" fill="url(#hide)" />
+            <path fill="#5cbda5" opacity=".55" d="M0 0h230L120 180 0 230zM800 0H560l70 140 170 90zM330 640l70-150 90 150z" />
+            <path fill="#1c5e50" opacity=".4" d="M0 640V470l130 60 60 110zM800 640V450l-150 70-70 120zM360 0l40 110L470 0z" />
+            <g id="eyes" class="shut">
+              <g class="eye">
+                <circle cx="235" cy="330" r="138" fill="#fff" stroke="#14163a" stroke-width="16" />
+                <g class="look"><circle cx="235" cy="330" r="74" fill="url(#iris)" stroke="#d9760c" stroke-width="6" /><circle cx="235" cy="330" r="36" fill="#14163a" /><circle cx="211" cy="304" r="20" fill="#fff" /><circle cx="258" cy="354" r="9" fill="#fff" /></g>
+                <g class="lid"><circle cx="235" cy="330" r="146" fill="#3f9a84" /><path d="M95 345q140 80 280 0" fill="none" stroke="#14163a" stroke-width="16" stroke-linecap="round" /></g>
+              </g>
+              <g class="eye">
+                <circle cx="565" cy="330" r="138" fill="#fff" stroke="#14163a" stroke-width="16" />
+                <g class="look"><circle cx="565" cy="330" r="74" fill="url(#iris)" stroke="#d9760c" stroke-width="6" /><circle cx="565" cy="330" r="36" fill="#14163a" /><circle cx="541" cy="304" r="20" fill="#fff" /><circle cx="588" cy="354" r="9" fill="#fff" /></g>
+                <g class="lid"><circle cx="565" cy="330" r="146" fill="#3f9a84" /><path d="M425 345q140 80 280 0" fill="none" stroke="#14163a" stroke-width="16" stroke-linecap="round" /></g>
+              </g>
+              <path class="brow" d="M130 150l200-34" stroke="#1d5f50" stroke-width="34" stroke-linecap="round" />
+              <path class="brow" d="M670 150l-200-34" stroke="#1d5f50" stroke-width="34" stroke-linecap="round" />
+            </g>
+          </svg>
+          <canvas id="snow" tabindex="0" role="img" aria-label="A snowy lot with a small plow. Drag across it, or use the arrow keys, to clear the snow. Two huge eyes are underneath."></canvas>
+          <div class="hud" aria-hidden="true"><b id="pct">0%</b> <span>clear</span></div>
+          <p class="radio" id="radio" role="status"><b>Marge, dispatch</b><span id="radio-line">Drag the plow around. 85% will do.</span></p>
+        </div>
+      </section>
+
+      <section class="shift" id="shift">
+        <h2>Clear the street. Keep what turns up.</h2>
+        <div class="reel">
+          <figure class="shot wide">
+            <img src="assets/shot-plow.webp" width="1300" height="617" alt="The plow cutting a path through deep snow past a snowman, lit trees and glowing gas cans" loading="lazy" />
+            <figcaption><b>Every shift runs on one tank</b>Push snow for pay, grab gas cans to stay out longer, and keep a clean streak going for more money.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/shot-find.webp" width="1300" height="603" alt="A pop-up that reads New find, Open Fridge, warmer inside than out" loading="lazy" />
+            <figcaption><b>People lost some odd things</b>An open fridge. A jukebox that only plays songs about shovels. Anything you dig up, you keep.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/shot-cab.webp" width="1300" height="617" alt="View from inside the cab, over the steering wheel, of houses with string lights" loading="lazy" />
+            <figcaption><b>Drive from above or from the cab</b>One button drops you behind the wheel, right down at snow level.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/shot-map.webp" width="1300" height="617" alt="The world map: a small snowy planet with numbered levels" loading="lazy" />
+            <figcaption><b>100 levels on one small planet</b>It starts at Maple Street, with 8 mini games along the way.</figcaption>
+          </figure>
+          <figure class="shot tall">
+            <img src="assets/shot-phone.webp" width="500" height="605" alt="The game in a narrow phone-shaped window with an on-screen joystick" loading="lazy" />
+            <figcaption><b>Fits your phone</b>A joystick and big buttons, same town, same snow.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="garage" id="garage">
+        <div class="garage-head">
+          <h2>Sixteen ways to move snow</h2>
+          <p>The Council Plow is yours from the start, and three more are bought with money you earn plowing. The other twelve are optional paid extras. You can finish the story without them.</p>
+        </div>
+        <ul class="trucks" id="trucks" tabindex="0" aria-label="Vehicles, scroll sideways">
+          <li><img src="assets/council-plow.webp" width="580" height="435" alt="Council Plow, an orange council snowplow" loading="lazy" /><div><h3>Council Plow</h3><p>Reliable. Beige inside.</p><p class="horn">Horn: blade slam</p><p class="how">Yours from the start</p></div></li>
+          <li><img src="assets/old-betsy.webp" width="580" height="435" alt="Old Betsy, an old orange pickup with a plow blade" loading="lazy" /><div><h3>Old Betsy</h3><p>Quicker, and turns on a coin.</p><p class="horn">Horn: ah-OO-gah and a backfire</p><p class="how">In-game money</p></div></li>
+          <li><img src="assets/big-red.webp" width="580" height="435" alt="Big Red, a red fire engine with a ladder" loading="lazy" /><div><h3>Big Red</h3><p>12 more seconds of fuel.</p><p class="horn">Horn: siren and water cannons</p><p class="how">In-game money</p></div></li>
+          <li><img src="assets/smooth-operator.webp" width="580" height="435" alt="Smooth Operator, an ice resurfacing machine" loading="lazy" /><div><h3>Smooth Operator</h3><p>Ice machine. Never slides, turns tighter.</p><p class="horn">Horn: stadium organ and an ice spin</p><p class="how">In-game money</p></div></li>
+          <li><img src="assets/night-bus.webp" width="580" height="435" alt="The Night Bus, a blue double-decker bus" loading="lazy" /><div><h3>The Night Bus</h3><p>16 more seconds of fuel and a wider blade.</p><p class="horn">Horn: rooftop disco</p><p class="how">Optional, paid</p></div></li>
+          <li><img src="assets/major-slush.webp" width="580" height="435" alt="Major Slush, a white snow tank that fires snowballs" loading="lazy" /><div><h3>Major Slush</h3><p>Nothing slows it down. Much wider blade.</p><p class="horn">Horn: snowball cannon</p><p class="how">Optional, paid</p></div></li>
+          <li><img src="assets/quackers.webp" width="580" height="435" alt="Quackers, a giant rubber duck in a blue cap" loading="lazy" /><div><h3>Quackers</h3><p>Quick on the turn, 20% more pay.</p><p class="horn">Horn: enormous quack</p><p class="how">Optional, paid</p></div></li>
+          <li><img src="assets/captain-bubbles.webp" width="580" height="435" alt="Captain Bubbles, a yellow submarine with a gull on top" loading="lazy" /><div><h3>Captain Bubbles</h3><p>Never slides. Sees much further, big tank.</p><p class="horn">Horn: sonar and a fountain</p><p class="how">Optional, paid</p></div></li>
+          <li><img src="assets/moonshot.webp" width="580" height="435" alt="Moonshot, a red and white rocket on wheels" loading="lazy" /><div><h3>Moonshot</h3><p>Fast. Boost charges twice as quickly.</p><p class="horn">Horn: countdown and lift-off</p><p class="how">Optional, paid</p></div></li>
+          <li><img src="assets/mister-drift.webp" width="580" height="435" alt="Mister Drift, an ice cream van with a giant cone" loading="lazy" /><div><h3>Mister Drift</h3><p>25% more pay on every story shift.</p><p class="horn">Horn: flying ice cream</p><p class="how">Optional, paid</p></div></li>
+          <li><img src="assets/stomper.webp" width="580" height="435" alt="Stomper, an orange monster truck" loading="lazy" /><div><h3>Stomper</h3><p>Wider blade, shrugs off drifts.</p><p class="horn">Horn: train horn wheelie</p><p class="how">Optional, paid</p></div></li>
+          <li><img src="assets/definitely-a-truck.webp" width="580" height="435" alt="Definitely A Truck, a flying saucer with a plow blade" loading="lazy" /><div><h3>Definitely A Truck</h3><p>Hovers. Ignores ice, sees further.</p><p class="horn">Horn: tractor beam</p><p class="how">Optional, paid</p></div></li>
+          <li><img src="assets/smoulder.webp" width="580" height="435" alt="Smoulder, a green dragon on wheels" loading="lazy" /><div><h3>Smoulder</h3><p>Breathes fire on a clean streak.</p><p class="horn">Horn: fire breath</p><p class="how">Optional, paid</p></div></li>
+          <li><img src="assets/old-number-nine.webp" width="580" height="435" alt="Old Number Nine, a green and red steam engine" loading="lazy" /><div><h3>Old Number Nine</h3><p>Steam engine. Very wide blade, 25% more pay.</p><p class="horn">Horn: steam whistle and smoke rings</p><p class="how">Optional, paid</p></div></li>
+          <li><img src="assets/rexcavator.webp" width="580" height="435" alt="Rexcavator, a teal robot dinosaur" loading="lazy" /><div><h3>Rexcavator</h3><p>Robot dinosaur. Wide, strong, fast, 35% more pay.</p><p class="horn">Horn: stomp and roar</p><p class="how">Optional, paid</p></div></li>
+          <li><img src="assets/big-red-sleigh.webp" width="580" height="435" alt="The Big Red Sleigh, Santa in a sleigh with reindeer and a plow blade" loading="lazy" /><div><h3>The Big Red Sleigh</h3><p>Santa, four reindeer, 50% more pay. Glides over ice.</p><p class="horn">Horn: ho ho ho and flying presents</p><p class="how">Optional, paid</p></div></li>
+        </ul>
+        <div class="garage-nav"><button type="button" data-step="-1" aria-label="Previous vehicles">‹</button><button type="button" data-step="1" aria-label="More vehicles">›</button></div>
+      </section>
+
+      <section class="controls" id="controls">
+        <div class="panel">
+          <h2>Controls</h2>
+          <dl>
+            <div><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Drive (arrow keys work too)</dd></div>
+            <div><dt><kbd class="long">Space</kbd></dt><dd>Boost, once clean plowing has charged it</dd></div>
+            <div><dt><kbd>V</kbd></dt><dd>Switch between above and the cab</dd></div>
+            <div><dt><kbd>H</kbd></dt><dd>Horn. Every vehicle has its own</dd></div>
+            <div><dt><kbd>L</kbd></dt><dd>Headlights</dd></div>
+            <div><dt><kbd>G</kbd></dt><dd>Garage, for blade, engine, tank and radar upgrades</dd></div>
+          </dl>
+          <p>On a phone, use the joystick and the buttons on screen.</p>
+        </div>
+        <div class="making">
+          <h2>How it’s made</h2>
+          <p>I built Plow Night with Three.js and Vite. There are no downloaded 3D models or sound files in it. The town, the trucks and every horn are generated in code.</p>
+          <p>It came out on December 22, 2026, and it’s my entry in Snow Surprise, RUN’s winter game jam.</p>
+          <p class="sig"><a href="https://phcodesage.github.io/">Rechcel Toledo, phcodesage</a></p>
+        </div>
+      </section>
+
+      <section class="last">
+        <img src="assets/cover.webp" width="540" height="540" alt="Plow Night cover: a tiny orange plow in front of a huge creature with wide eyes" loading="lazy" />
+        <div>
+          <h2>The town is still buried.</h2>
+          <a class="play" href="https://w.run/groovymarlin440/plow-night" target="_blank" rel="noopener"><span>Start your shift</span></a>
+          <p class="fine">Free, no download. Opens on RUN.world.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <a href="https://phcodesage.github.io/">Portfolio</a>
+      <a href="https://phcodesage.github.io/projects/">More projects</a>
+      <a href="https://phcodesage.github.io/#contact">Contact</a>
+    </footer>
+  </body>
+</html>

@@ -11,6 +11,7 @@ export const PROJECTS = {
   'mermail-skills': 'Mermail Skills',
   'causify-helpers': 'Causify Helpers',
   yawp: 'yawp',
+  'plow-night': 'Plow Night',
   issueanvil: 'IssueAnvil',
   swiftpos: 'SwiftPOS',
   'sagemovies-tui': 'SageMovies TUI',
@@ -30,6 +31,7 @@ export const PAGE_PROJECTS = {
   '/case-studies/unbreakable-you.html': 'unbreakable-you',
   '/case-studies/jinjalume.html': 'jinjalume',
   '/jinjalume/': 'jinjalume',
+  '/plow-night/': 'plow-night',
 };
 
 export const PATHS = new Set(['/', '/resume.html', ...Object.keys(PAGE_PROJECTS)]);
