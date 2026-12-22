@@ -126,11 +126,12 @@
       W = box.width; H = box.height; dpr = Math.min(2, devicePixelRatio || 1);
       canvas.width = field.width = Math.round(W * dpr); canvas.height = field.height = Math.round(H * dpr);
       f.setTransform(dpr, 0, 0, dpr, 0, 0);
-      blade = Math.max(50, Math.min(92, W * .125));
+      blade = Math.max(50, Math.min(100, W * .14));
       cells.fill(0); stage = 0; puffs = []; goal = null; eyes.classList.add('shut');
       layField();
-      truck = { x: -blade, y: H * .385, a: 0 };
-      const route = [{ x: W * .93, y: H * .385 }, { x: W * .93, y: H * .515 }, { x: W * .07, y: H * .515 }, { x: W * .07, y: H * .645 }, { x: W * .9, y: H * .645 }];
+      const gap = blade * .84, top = H * .515 - gap;
+      truck = { x: -blade, y: top, a: 0 };
+      const route = [[.93, 0], [.93, 1], [.07, 1], [.07, 2], [.9, 2]].map(([x, n]) => ({ x: W * x, y: top + gap * n }));
       if (still) {
         let p = truck; route.forEach(q => { clear(p.x, p.y, q.x, q.y); p = q; });
         truck = { ...p, a: 0 }; report(); look(); draw();

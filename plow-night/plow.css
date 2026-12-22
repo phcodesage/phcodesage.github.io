@@ -38,7 +38,7 @@ a { color: inherit; }
 .play { position: relative; display: inline-block; min-width: 270px; margin-top: 34px; text-align: center; text-decoration: none; color: var(--ink); background: var(--orange); border: 4px solid var(--ink); border-radius: 6px 6px 10px 10px; box-shadow: 0 6px 0 #05061a; font: 400 1.35rem/1 var(--display); transition: transform .12s, box-shadow .12s; }
 .play span { display: block; padding: 20px 30px 16px; }
 .play::after { content: ''; display: block; height: 13px; background: repeating-linear-gradient(-55deg, var(--ink) 0 11px, var(--yellow) 11px 22px); border-top: 3px solid var(--ink); }
-.play::before { content: ''; position: absolute; left: -10px; right: -10px; top: -14px; height: 22px; background: radial-gradient(circle at 15px 14px, #fff 0 13px, transparent 13.5px) 0 0 / 30px 14px repeat-x, radial-gradient(circle at 12px 0, #fff 0 9px, transparent 9.5px) 6px 13px / 38px 9px repeat-x, linear-gradient(#fff, #fff) 0 9px / 100% 6px no-repeat; border-radius: 8px; }
+.play::before { content: ''; position: absolute; left: -10px; right: -10px; top: -14px; height: 22px; background: radial-gradient(ellipse 52% 100% at 50% 100%, #fff 98%, transparent) 0 0 / 34px 12px round no-repeat, radial-gradient(ellipse 50% 100% at 50% 0, #fff 98%, transparent) 0 11px / 26px 10px round no-repeat; }
 .play:hover { background: #ff7c34; }
 .play:active { transform: translateY(5px); box-shadow: 0 1px 0 #05061a; }
 .fine { font-size: 1.08rem; margin-top: 18px; }
