@@ -38,7 +38,7 @@
   Yes. You can reach him directly at `rechceltoledo@gmail.com` or via `https://phcodesage.github.io/#contact` for focused 2–4 week MVP sprints or dedicated ongoing engineering partnerships.
 
 ## Selected Projects & Case Studies
-- [Quotewright](https://phcodesage.github.io/quotewright/): Sample app for trade quotes and jobs, built with Laravel 13, React 19, jQuery, SQLite and Docker. Live demo at https://quotewright.onrender.com
+- [Quotewright](https://phcodesage.github.io/quotewright/): Sample app for trade quotes and jobs, built with Laravel 13, React 19, jQuery, SQLite and Docker. Live demo at https://quotewright.onrender.com, code at https://github.com/phcodesage/quotewright
 - [Plow Night](https://phcodesage.github.io/plow-night/): Free 3D snowplow game built with Three.js, with 100 levels and 16 vehicles. Playable in the browser at https://w.run/groovymarlin440/plow-night
 - [Clara Health — Voice AI Healthcare Companion](https://phcodesage.github.io/case-studies/clara-health.html): Voice AI companion, specialist discovery, appointment booking, and clinician documentation workspace.
 - [Tawaflick — Philippine Meme & Media Platform](https://phcodesage.github.io/case-studies/tawaflick.html): Browser-local WebCodecs GIF and short-video conversion backed by Cloudflare Pages, D1, and R2.
