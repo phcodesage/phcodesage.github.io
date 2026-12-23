@@ -12,6 +12,7 @@ export const PROJECTS = {
   'causify-helpers': 'Causify Helpers',
   yawp: 'yawp',
   'plow-night': 'Plow Night',
+  quotewright: 'Quotewright',
   issueanvil: 'IssueAnvil',
   hearsage: 'Hearsage',
   swiftpos: 'SwiftPOS',
@@ -33,6 +34,7 @@ export const PAGE_PROJECTS = {
   '/case-studies/jinjalume.html': 'jinjalume',
   '/jinjalume/': 'jinjalume',
   '/plow-night/': 'plow-night',
+  '/quotewright/': 'quotewright',
 };
 
 export const PATHS = new Set(['/', '/resume.html', ...Object.keys(PAGE_PROJECTS)]);

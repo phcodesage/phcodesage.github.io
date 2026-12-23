@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quotewright: a Laravel and React app for trade quotes, by Rechcel Toledo (phcodesage)</title>
+    <meta name="description" content="A sample app for small trade businesses, built with Laravel 13, React 19 and jQuery. Write a quote, let the customer accept it on their own page, and book the job. Try the live demo." />
+    <link rel="canonical" href="https://phcodesage.github.io/quotewright/" />
+    <meta name="theme-color" content="#1b2a4e" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Quotewright" />
+    <meta property="og:title" content="Quotewright: quotes and jobs for small trades" />
+    <meta property="og:description" content="A Laravel and React app you can try now. No sign-up." />
+    <meta property="og:url" content="https://phcodesage.github.io/quotewright/" />
+    <meta property="og:image" content="https://phcodesage.github.io/quotewright/assets/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
+    <meta property="og:image:alt" content="The Quotewright board, with quotes on coloured slips and a week of jobs" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@phcodesage" />
+    <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" />
+    <link rel="stylesheet" href="quotewright.css?v=20261224a" />
+    <script src="../site-analytics.js?v=20261111" defer></script>
+    <script src="quotewright.js?v=20261224a" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Quotewright",
+        "url": "https://phcodesage.github.io/quotewright/",
+        "image": "https://phcodesage.github.io/quotewright/assets/share.jpg",
+        "description": "A sample app for small trade businesses: quotes, a customer page and job booking, built with Laravel and React.",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "datePublished": "2026-12-24",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://quotewright.onrender.com" },
+        "author": { "@type": "Person", "@id": "https://phcodesage.github.io/#rechcel-toledo", "name": "Rechcel Toledo", "alternateName": "phcodesage", "url": "https://phcodesage.github.io/" }
+      }
+    </script>
+  </head>
+  <body data-analytics-project="quotewright">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="bar">
+      <a class="wordmark" href="#top">Quotewright</a>
+      <nav aria-label="Page">
+        <a href="#screens">Screens</a>
+        <a href="#stack">Tech stack</a>
+        <a href="#fixes">Fixes</a>
+        <a class="btn" href="https://quotewright.onrender.com" target="_blank" rel="noopener">Open the demo</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div>
+          <h1>A trade quote, from first call to finished job.</h1>
+          <p class="lead">Quotewright is a sample app I built with Laravel and React. An electrician writes the quote, the customer picks their extras and accepts, and the job goes in the diary.</p>
+          <a class="btn primary" href="https://quotewright.onrender.com" target="_blank" rel="noopener">Open the live demo</a>
+          <p class="fine">No sign-up. If it has been asleep, the first visit takes about a minute.</p>
+        </div>
+
+        <!-- A small working copy of the customer's page -->
+        <form class="docket" id="docket" data-state="sent" aria-label="Try a sample quote">
+          <header>
+            <div><p>Try it as the customer</p><h2>Switchboard replacement</h2></div>
+            <span class="stamp">1049</span>
+          </header>
+          <ul class="work">
+            <li data-cents="46500"><span>New 24-pole switchboard</span><b>$465.00</b></li>
+            <li data-cents="75600"><span>Safety switches, 9</span><b>$756.00</b></li>
+            <li data-cents="126750"><span>Labour, two people, 6.5 hours</span><b>$1,267.50</b></li>
+            <li data-cents="23800" class="off"><label><input type="checkbox" /> Add surge protection</label><b>$238.00</b></li>
+          </ul>
+          <dl class="sums" aria-live="polite">
+            <div><dt>GST</dt><dd id="gst">$248.85</dd></div>
+            <div class="total"><dt>Total</dt><dd id="total">$2,737.35</dd></div>
+          </dl>
+          <div class="answer">
+            <button class="btn primary" type="submit" id="accept">Accept this quote</button>
+            <p id="after" role="status"></p>
+          </div>
+        </form>
+      </section>
+
+      <section id="screens" class="screens">
+        <h2>The colour of the paper tells you where a quote is up to</h2>
+        <p class="lead">It works like a carbon-copy docket book. White is a draft, yellow is with the customer, and green is accepted.</p>
+        <div class="shots">
+          <figure class="wide">
+            <img src="assets/board.webp" width="1400" height="788" alt="The board: requests to quote, drafts, quotes with customers and jobs to book, on coloured slips" loading="lazy" />
+            <figcaption>The board shows what needs doing today, and the week ahead.</figcaption>
+          </figure>
+          <figure class="wide">
+            <img src="assets/editor.webp" width="1400" height="788" alt="The quote editor with two lines of work and prices" loading="lazy" />
+            <figcaption>Totals and GST add up as you type, in whole cents.</figcaption>
+          </figure>
+          <figure class="phone">
+            <img src="assets/customer.webp" width="600" height="1169" alt="A customer's quote on a phone with an optional timer ticked and an Accept button" loading="lazy" />
+            <figcaption>Customers answer on their own page, with no sign-in.</figcaption>
+          </figure>
+          <figure class="phone">
+            <img src="assets/jobs.webp" width="600" height="1169" alt="A week of jobs on a phone, each with a time, a crew and a status" loading="lazy" />
+            <figcaption>Accepted quotes become jobs with a day and a crew.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="stack" class="stack">
+        <div class="sheet">
+          <header><h2>Tech stack</h2><span class="stamp">Parts used</span></header>
+          <table>
+            <thead><tr><th scope="col">Part</th><th scope="col">What it does here</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Laravel 13, PHP 8.4</th><td>The API, sign-in sessions, validation and database</td></tr>
+              <tr><th scope="row">React 19, React Router</th><td>The board, quotes, jobs and customers</td></tr>
+              <tr><th scope="row">Blade, jQuery 4</th><td>The page a customer opens from their link</td></tr>
+              <tr><th scope="row">SQLite</th><td>A private copy of the sample data for each visitor</td></tr>
+              <tr><th scope="row">Vite</th><td>Builds the scripts and styles</td></tr>
+              <tr><th scope="row">PHPUnit, Vitest, Playwright</th><td>Tests for the API, the money maths and a whole job in a real browser</td></tr>
+              <tr><th scope="row">Docker, FrankenPHP</th><td>One container that runs the lot</td></tr>
+              <tr><th scope="row">GitHub Actions</th><td>Runs every test on each push</td></tr>
+              <tr><th scope="row">Render</th><td>Hosts the live demo</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="fixes" class="fixes">
+        <h2>Bugs and slow spots I found and fixed</h2>
+        <p class="lead">These turned up while I was testing the app. The times are from my test setup.</p>
+        <table>
+          <thead><tr><th scope="col">What was wrong</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">The customer list read the whole quotes table for every row, with 24,000 quotes stored</th><td data-label="Before">114 ms</td><td data-label="After">4 ms</td></tr>
+            <tr><th scope="row">The list of sent quotes looked the business up again for each one</th><td data-label="Before">27 queries</td><td data-label="After">8 queries</td></tr>
+            <tr><th scope="row">Ten people opening the demo at once locked the database</th><td data-label="Before">3 to 6 failed</td><td data-label="After">None failed</td></tr>
+            <tr><th scope="row">The page went blank on the first click in a new version of Chrome</th><td data-label="Before">Blank</td><td data-label="After">Works</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="last">
+        <h2>Have a Laravel or React app that needs fixing?</h2>
+        <p><a class="btn primary" href="https://phcodesage.github.io/#contact">Get in touch</a></p>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>A sample project. The business, customers and prices are made up.</p>
+      <nav aria-label="More"><a href="https://phcodesage.github.io/">Rechcel Toledo, phcodesage</a> <a href="https://phcodesage.github.io/projects/">More projects</a></nav>
+    </footer>
+  </body>
+</html>

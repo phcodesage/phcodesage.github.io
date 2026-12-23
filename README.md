@@ -27,6 +27,7 @@ The personal gallery in About contains nine photos in `assets/about/`. Full-size
 
 ## Also in the portfolio
 
+- [Quotewright](https://phcodesage.github.io/quotewright/) — a sample app for trade quotes and jobs, built with Laravel, React and jQuery. [Open the demo](https://quotewright.onrender.com).
 - [Plow Night](https://phcodesage.github.io/plow-night/) — a free 3D snowplow game with 100 levels, built with Three.js. [Play it](https://w.run/groovymarlin440/plow-night).
 - [Hearsage](https://github.com/phcodesage/hearsage) — open-source captions for any audio or video, written in the browser with no upload.
 - [Chunk Icons](https://github.com/phcodesage/chunk-icons) — open-source animated blocky icons for React, Vue, Svelte and the web.
