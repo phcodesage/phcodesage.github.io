@@ -47,4 +47,5 @@
 - [Exceed Learning Center](https://phcodesage.github.io/case-studies/exceed-learning-center.html): Ongoing platform engineering and technical stewardship for a New York education platform.
 - [Unbreakable You](https://phcodesage.github.io/case-studies/unbreakable-you.html): Full-stack web platform and long-term technical stewardship.
 - [CodeSage Orchestrator](https://github.com/phcodesage/codesage-orchestrator): Multi-agent orchestration framework for AI coding workflows.
+- [Hearsage](https://hearsage.pages.dev/): Open-source caption maker for audio and video. Speech recognition runs in the browser, so files are never uploaded.
 - [IssueAnvil](https://github.com/phcodesage/issueanvil): Deterministic Rust CLI for GitHub issue and PR housekeeping.

@@ -13,6 +13,7 @@ export const PROJECTS = {
   yawp: 'yawp',
   'plow-night': 'Plow Night',
   issueanvil: 'IssueAnvil',
+  hearsage: 'Hearsage',
   swiftpos: 'SwiftPOS',
   'sagemovies-tui': 'SageMovies TUI',
   virex: 'Virex',
