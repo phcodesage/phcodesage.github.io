@@ -159,6 +159,7 @@ a:hover { text-decoration: underline; color: var(--link); }
   transform: none;
   transition: opacity 0.4s ease, transform 0.4s ease;
 }
+.panel:focus { outline: none; }
 .col-md { max-width: 572px; margin: 0 auto; }
 .col-lg { max-width: 1180px; margin: 0 auto; }
 
@@ -311,6 +312,7 @@ a:hover { text-decoration: underline; color: var(--link); }
   .work-filters { gap: 6px; margin-bottom: 20px; }
   .work-filter { padding: 0 13px; font-size: 14px; }
   .work-grid { gap: 24px 12px; }
+  .work-grid.solo { grid-template-columns: 1fr; }
   .project-main b { font-size: 16px; }
   .project-main small, .project-links { font-size: 13px; }
 }

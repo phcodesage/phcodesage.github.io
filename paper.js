@@ -104,6 +104,8 @@
     const type = chosen.dataset.filter;
     filters.forEach(f => f.setAttribute('aria-pressed', String(f === chosen)));
     typed.forEach(el => { el.hidden = type !== 'all' && !el.dataset.type.split(' ').includes(type); });
+    const grid = document.querySelector('.work-grid');
+    grid?.classList.toggle('solo', grid.querySelectorAll('.project-card:not([hidden])').length === 1);
     if (announce && workStatus) {
       const count = typed.filter(el => !el.hidden).length;
       workStatus.textContent = `${chosen.textContent}: ${count} ${count === 1 ? 'project' : 'projects'}`;
