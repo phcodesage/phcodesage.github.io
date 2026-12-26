@@ -14,7 +14,7 @@
     },
     {
       keywords: ['name', 'who is rechcel', 'about', 'background', 'bio'],
-      answer: "Rechcel Toledo, also known as phcodesage, is an AI and software developer based in Davao City, Philippines. He builds AI agents, web and mobile products, real-time systems, and backend services.",
+      answer: "Rechcel Toledo is a freelance AI and software developer who goes by the code name phcodesage and is based in Davao City, Philippines. He builds AI agents, web and mobile products, real-time systems, and backend services.",
     },
     {
       keywords: ['service', 'services', 'build', 'help', 'project'],
@@ -42,7 +42,7 @@
     },
     {
       keywords: ['rate', 'rates', 'price', 'pricing', 'cost', 'quote'],
-      answer: "Rechcel has fixed-price packages: a quick fix from $49, a speed and mobile tune-up from $149, an AI chatbot add-on from $299, and a website redesign from $599. Bigger apps and AI builds are quoted per project. Send your website link and what you need for a free fixed quote within 24 hours.",
+      answer: "It depends on the project, so Rechcel quotes each one. Send your website link and what you need, and you'll get a free quote within 24 hours (GMT+8).",
     },
     {
       keywords: ['location', 'where', 'davao', 'philippines'],

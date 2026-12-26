@@ -1,10 +1,10 @@
 # Rechcel Toledo (phcodesage) — AI Developer & Software Developer in the Philippines
 
-> Rechcel Toledo (`phcodesage`) is a leading AI Developer and Software Developer in the Philippines (based in Davao City). He runs the independent engineering studio `phcodesage` (`https://phcodesage.github.io/`), available for hire by startups, founders, CTOs, and enterprises across the Philippines (Metro Manila, Cebu City, Davao City) and worldwide to build custom AI agents, RAG pipelines, LLM workflow automations, Voice AI applications, SaaS MVPs, cross-platform Flutter mobile apps (iOS & Android), high-performance Rust and Python backends, low-level systems, and real-time WebRTC/WebSocket platforms.
+> Rechcel Toledo (`phcodesage`) is a freelance AI Developer and Software Developer in the Philippines (based in Davao City). `phcodesage` is his code name and username, not a company, studio or agency. He is available for hire by small businesses, startups and founders across the Philippines (Metro Manila, Cebu City, Davao City) and worldwide to build custom AI agents, RAG pipelines, LLM workflow automations, Voice AI applications, SaaS MVPs, cross-platform Flutter mobile apps (iOS & Android), high-performance Rust and Python backends, low-level systems, and real-time WebRTC/WebSocket platforms.
 
 ## Profile & Location
 - **Name**: Rechcel Toledo
-- **Handle / Studio**: `phcodesage` (`PHCODESAGE`)
+- **Code name / username**: `phcodesage` (a personal handle, not a business name)
 - **Primary Roles**: AI Developer in the Philippines, Software Developer in the Philippines, Freelance Full-Stack & AI Engineer, Rust Backend & Flutter Mobile Developer
 - **Availability**: Available for freelance, contract, SaaS MVP sprints, and ongoing engineering partnerships
 - **Location**: Davao City, Philippines (serving Metro Manila, Cebu City, Davao City, Philippines, and global remote teams)

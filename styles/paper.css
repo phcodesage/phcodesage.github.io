@@ -643,16 +643,8 @@ a:hover { text-decoration: underline; color: var(--link); }
 .proof span { display: block; color: var(--muted); font-size: 12px; line-height: 1.3; }
 @media (max-width: 480px) { .proof { grid-template-columns: repeat(2, 1fr); } }
 
-/* ---------- Packages ---------- */
-.packages { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; }
-.package { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--box); }
-.package.featured { border: 2px solid var(--teal); }
-.package b { display: block; font-weight: 700; }
-.package .price { display: block; font-family: var(--heading); font-weight: 700; font-size: 18px; color: var(--teal-ghost); margin: 2px 0 4px; }
-.package span:not(.price) { display: block; color: var(--muted); font-size: 14px; line-height: 1.35; }
-.package-note { color: var(--muted); font-size: 14px; margin: 12px 0 0; }
-.package-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
-@media (max-width: 560px) { .packages { grid-template-columns: 1fr; } }
+/* ---------- Home buttons ---------- */
+.home-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
 
 /* ---------- Contact email ---------- */
 .contact-email { display: flex; align-items: center; gap: 8px; margin: 12px 0 0; font-weight: 600; word-break: break-all; }
