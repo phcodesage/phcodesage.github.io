@@ -42,7 +42,7 @@
 ## Selected Projects & Case Studies
 All projects sit in one Work section, sorted by type: websites (https://phcodesage.github.io/#work/website), web apps (#work/webapp), games (#work/game), mobile apps (#work/mobile), desktop (#work/desktop) and developer tools (#work/devtool).
 - [Quotewright](https://phcodesage.github.io/quotewright/): Sample app for trade quotes and jobs, built with Laravel 13, React 19, jQuery, SQLite and Docker. Live demo at https://quotewright.onrender.com, code at https://github.com/phcodesage/quotewright
-- [Plow Night](https://phcodesage.github.io/plow-night/): Free 3D snowplow game built with Three.js, with 100 levels and 16 vehicles. Playable in the browser at https://w.run/groovymarlin440/plow-night
+- [Plow Night](https://phcodesage.github.io/plow-night/): Free 3D snowplow game built with Three.js, with 100 levels and 16 vehicles. Playable in the browser at https://run.world/phcodesage/plow-night
 - [Kwentaro](https://github.com/phcodesage/kwentaro): Open-source, offline point-of-sale app for Android with a barcode scanner, built with Kotlin and Jetpack Compose.
 - [Clara Health — Voice AI Healthcare Companion](https://phcodesage.github.io/case-studies/clara-health.html): Voice AI companion, specialist discovery, appointment booking, and clinician documentation workspace.
 - [Tawaflick — Philippine Meme & Media Platform](https://phcodesage.github.io/case-studies/tawaflick.html): Browser-local WebCodecs GIF and short-video conversion backed by Cloudflare Pages, D1, and R2.
