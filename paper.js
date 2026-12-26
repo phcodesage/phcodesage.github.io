@@ -97,6 +97,8 @@
   const filters = [...document.querySelectorAll('.work-filter')];
   const typed = [...document.querySelectorAll('#work [data-type]')];
   const workStatus = document.querySelector('.work-status');
+  const workScroll = document.querySelector('.work-scroll');
+  const filterRow = document.querySelector('.work-filters');
 
   function applyFilter(name, announce = false) {
     const chosen = filters.find(f => f.dataset.filter === name) ?? filters[0];
@@ -106,6 +108,9 @@
     typed.forEach(el => { el.hidden = type !== 'all' && !el.dataset.type.split(' ').includes(type); });
     const grid = document.querySelector('.work-grid');
     grid?.classList.toggle('solo', grid.querySelectorAll('.project-card:not([hidden])').length === 1);
+    if (workScroll) workScroll.scrollTop = 0;
+    // On phones the filters are one swiping row, so bring the chosen one into view.
+    if (filterRow) filterRow.scrollLeft = chosen.offsetLeft - filterRow.offsetLeft - (filterRow.clientWidth - chosen.offsetWidth) / 2;
     if (announce && workStatus) {
       const count = typed.filter(el => !el.hidden).length;
       workStatus.textContent = `${chosen.textContent}: ${count} ${count === 1 ? 'project' : 'projects'}`;

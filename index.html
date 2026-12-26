@@ -204,7 +204,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;700&display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
-    <link rel="stylesheet" href="styles/paper.css?v=20261226d" />
+    <link rel="stylesheet" href="styles/paper.css?v=20261226e" />
     <link rel="stylesheet" href="jovani.css?v=20261211c" />
     <script>
       try {
@@ -212,7 +212,7 @@
         if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
       } catch {}
     </script>
-    <script src="paper.js?v=20261226d" defer></script>
+    <script src="paper.js?v=20261226e" defer></script>
     <script src="jovani.js?v=20261226c" defer></script>
     <script src="site-analytics.js?v=20261111" defer></script>
   </head>
@@ -282,8 +282,8 @@
 
         <!-- WORK -->
         <section id="work" class="panel" role="tabpanel" aria-labelledby="work-title">
-          <div class="col-lg">
-            <div class="work-head">
+          <div class="work-head">
+            <div class="col-lg">
               <h2 id="work-title" class="section-title">Work</h2>
               <p class="work-intro">Client sites, my own products and a 3D game. Pick a type to see just those.</p>
               <div class="work-filters" role="group" aria-label="Show projects by type">
@@ -297,6 +297,9 @@
               </div>
               <p class="work-status" role="status"></p>
             </div>
+          </div>
+          <div class="work-scroll" role="region" aria-label="Projects" tabindex="0">
+            <div class="col-lg">
             <!-- data-type is what the filters match; a project can list more than one type. -->
             <div class="work-grid">
               <div class="project-card" data-type="website">
@@ -383,6 +386,7 @@
             <div class="work-more">
               <a class="archive-item" data-type="devtool" href="https://github.com/causify-ai/helpers/pull/1396" target="_blank" rel="noreferrer" data-analytics-project="causify-helpers"><b>Causify Helpers</b><small>Open-source PR, Python linter</small></a>
               <a class="archive-item" href="https://github.com/phcodesage" target="_blank" rel="noreferrer"><b>All repos</b><small>on GitHub</small></a>
+            </div>
             </div>
           </div>
         </section>

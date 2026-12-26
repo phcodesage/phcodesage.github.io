@@ -142,7 +142,8 @@ a:hover { text-decoration: underline; color: var(--link); }
 }
 
 /* ---------- Panels ---------- */
-.stage { position: relative; overflow: hidden; }
+/* clip, not hidden: a hidden box can still be scrolled by focus or a #link */
+.stage { position: relative; overflow: hidden; overflow: clip; }
 .panel {
   position: absolute;
   inset: 0;
@@ -262,9 +263,16 @@ a:hover { text-decoration: underline; color: var(--link); }
 :root[data-theme="dark"] .home-socials .x:hover .bi { color: #ffffff; }
 
 /* ---------- Work ---------- */
+/* The heading and filters stay put; only .work-scroll moves. Both keep the same
+   scrollbar gutter so the filters line up with the cards. */
+#work { display: grid; grid-template-rows: auto minmax(0, 1fr); padding: 0; overflow: hidden; }
+.work-head { padding: clamp(16px, 4vh, 36px) 16px 0; border-bottom: 1px solid var(--line); overflow: hidden; scrollbar-gutter: stable; }
+.work-scroll { padding: 20px 16px 24px; overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; }
+.work-scroll:focus-visible { outline: 2px solid var(--teal); outline-offset: -2px; }
 .work-intro { color: var(--muted); margin: -4px 0 14px; }
-.work-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.work-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
 .work-filter {
+  flex: none;
   height: 40px;
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -309,12 +317,31 @@ a:hover { text-decoration: underline; color: var(--link); }
 .work-more { display: flex; flex-wrap: wrap; gap: 4px 32px; border-top: 1px solid var(--line); padding-top: 14px; }
 @media (max-width: 900px) { .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 767px) {
-  .work-filters { gap: 6px; margin-bottom: 20px; }
+  /* One row that swipes sideways, so the cards keep the height. */
+  .work-intro { display: none; }
+  .work-head .section-title { margin-bottom: 12px; }
+  .work-filters {
+    flex-wrap: nowrap;
+    gap: 6px;
+    margin: 0 -16px 6px;
+    padding: 4px 28px 6px 16px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+  }
+  .work-filters::-webkit-scrollbar { display: none; }
   .work-filter { padding: 0 13px; font-size: 14px; }
   .work-grid { gap: 24px 12px; }
   .work-grid.solo { grid-template-columns: 1fr; }
   .project-main b { font-size: 16px; }
   .project-main small, .project-links { font-size: 13px; }
+}
+@media (max-height: 480px) {
+  .work-head { padding-top: 10px; }
+  .work-head .section-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .work-intro { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .project-main img, .work-filter { transition: none; } }
 
@@ -377,7 +404,9 @@ a:hover { text-decoration: underline; color: var(--link); }
 }
 
 @media (max-width: 767px) {
-  .app { grid-template-rows: auto 1fr auto; }
+  /* The page area ends where the bottom tab bar starts, so nothing scrolls behind it. */
+  .app { --tab-bar: calc(66px + env(safe-area-inset-bottom)); }
+  .stage { margin-bottom: var(--tab-bar); }
   /* backdrop-filter would make the fixed bottom tab bar position relative to the header */
   .topbar { backdrop-filter: none; -webkit-backdrop-filter: none; }
   .topbar-inner { padding: 8px 16px; justify-content: space-between; }
@@ -386,6 +415,7 @@ a:hover { text-decoration: underline; color: var(--link); }
     position: fixed;
     left: 0; right: 0; bottom: 0;
     z-index: 6;
+    height: var(--tab-bar);
     justify-content: space-around;
     gap: 0;
     padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
@@ -402,7 +432,7 @@ a:hover { text-decoration: underline; color: var(--link); }
     border-radius: 6px;
   }
   .tab .bi { font-size: 20px; }
-  .panel { padding: 20px 16px calc(84px + env(safe-area-inset-bottom)); }
+  .panel { padding: 20px 16px 24px; }
   .avatar { width: 84px; height: 84px; }
   .archive-item b { display: block; }
   .archive-item small { font-size: 13px; }
