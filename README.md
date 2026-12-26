@@ -1,6 +1,6 @@
-# Rechcel Toledo (phcodesage) — Software Developer
+# Rechcel Toledo (phcodesage) — Software & Game Developer
 
-Hi, I’m Rechcel Toledo. I’m a freelance software developer in Davao, Philippines, and phcodesage is my code name online. I build thoughtful digital products across frontend, backend, open source, on-chain applications, and agent tooling.
+Hi, I’m Rechcel Toledo. I’m a freelance software and game developer in Davao, Philippines, and phcodesage is my code name online. I build thoughtful digital products across frontend, backend, open source, on-chain applications, and agent tooling.
 
 I enjoy turning rough ideas into clear, useful experiences—from polished interfaces and API-driven products to developer tools and blockchain experiments. I care about good product decisions, maintainable code, and the small details that make software feel considered.
 
@@ -29,6 +29,7 @@ The personal gallery in About contains nine photos in `assets/about/`. Full-size
 
 - [Quotewright](https://phcodesage.github.io/quotewright/) — a sample app for trade quotes and jobs, built with Laravel, React and jQuery. [Open the demo](https://quotewright.onrender.com).
 - [Plow Night](https://phcodesage.github.io/plow-night/) — a free 3D snowplow game with 100 levels, built with Three.js. [Play it](https://w.run/groovymarlin440/plow-night).
+- [Kwentaro](https://github.com/phcodesage/kwentaro) — an open-source, offline point-of-sale app for Android, built with Kotlin and Jetpack Compose.
 - [Hearsage](https://github.com/phcodesage/hearsage) — open-source captions for any audio or video, written in the browser with no upload.
 - [Chunk Icons](https://github.com/phcodesage/chunk-icons) — open-source animated blocky icons for React, Vue, Svelte and the web.
 
@@ -118,7 +119,7 @@ npm run build
 python3 -m http.server 8765
 ```
 
-Open `http://localhost:8765`. Homepage edits need no build. After changing utility classes in the Jinjalume gallery, run `npm run build` and commit the generated CSS. Hand-written styles live in `styles/site.css`, `jinjalume/site.css`, and `case-studies/styles.css`.
+Open `http://localhost:8765`. Homepage edits need no build. Every project sits in the Work section: each card’s `data-type` decides which filter shows it, and `#work/game` style links open a filter directly. After changing utility classes in the Jinjalume gallery, run `npm run build` and commit the generated CSS. Hand-written styles live in `styles/site.css`, `jinjalume/site.css`, and `case-studies/styles.css`.
 
 Project screenshots are stored locally in `assets/projects/`; capture sources are documented there. The contact form collects a reply number or username when WhatsApp or Telegram is selected. With JavaScript disabled, it submits through FormSubmit’s standard form endpoint using email as the reply channel.
 

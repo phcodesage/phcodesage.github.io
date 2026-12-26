@@ -12,5 +12,6 @@ Screenshots captured at 1440 × 1000 unless noted, then encoded as WebP. The ori
 - `unbreakable-you.webp`: https://unbreakable-you.com/
 - `jinjalume.webp`: local `/jinjalume/` gallery
 - `cookie-checkpoint.webp`: local development preview of https://github.com/phcodesage/cookie-checkpoint at commit `fa7b9c7`, with no wallet connected. The published Vercel demo returned `DEPLOYMENT_NOT_FOUND` at capture time, so the case study directs readers to the source and local setup instructions.
+- `lab/kwentaro.webp`: three screens from the app’s own screenshots at https://github.com/phcodesage/kwentaro (register, cart, insights), placed side by side on the app’s jade.
 
 Refresh these captures when the corresponding interfaces change. Preserve their aspect ratio in project cards and case studies.

@@ -14,15 +14,15 @@
     },
     {
       keywords: ['name', 'who is rechcel', 'about', 'background', 'bio'],
-      answer: "Rechcel Toledo is a freelance AI and software developer who goes by the code name phcodesage and is based in Davao City, Philippines. He builds AI agents, web and mobile products, real-time systems, and backend services.",
+      answer: "Rechcel Toledo is a freelance AI, software and game developer who goes by the code name phcodesage and is based in Davao City, Philippines. He builds AI agents, web and mobile products, games, real-time systems, and backend services.",
     },
     {
       keywords: ['service', 'services', 'build', 'help', 'project'],
-      answer: "Rechcel builds custom AI agents, RAG pipelines, workflow automation, Voice AI, SaaS MVPs, React/Next.js web apps, Flutter mobile apps, Rust/Python backends, and real-time WebRTC/WebSocket systems.",
+      answer: "Rechcel builds custom AI agents, RAG pipelines, workflow automation, Voice AI, SaaS MVPs, React/Next.js web apps, Flutter mobile apps, Rust/Python backends, real-time WebRTC/WebSocket systems, and browser games.",
     },
     {
       keywords: ['stack', 'technology', 'tech', 'language', 'framework'],
-      answer: "His stack includes Python, Rust, TypeScript, React, Next.js, Flutter, Flask/FastAPI, OpenAI/Claude integrations, MCP servers, WebRTC, WebSockets, Cloudflare, and deployment automation.",
+      answer: "His stack includes Python, Rust, TypeScript, React, Next.js, Three.js, Flutter, Kotlin, Flask/FastAPI, OpenAI/Claude integrations, MCP servers, WebRTC, WebSockets, Cloudflare, and deployment automation.",
     },
     {
       keywords: ['experience', 'work history', 'career', 'jobs'],
@@ -30,7 +30,11 @@
     },
     {
       keywords: ['project', 'projects', 'portfolio', 'works', 'case study'],
-      answer: "Selected work includes Clara Health, Tawaflick, Sage Cinema, Bugnaw, Unban Discord, Exceed Learning Center, and Unbreakable You. The portfolio also lists Jinjalume and other open-source experiments.",
+      answer: "Selected work includes client sites like Unbreakable You and Exceed Learning Center, web apps like Clara Health, Quotewright and Hearsage, the game Plow Night, the Android app Kwentaro, and the Mac app Virex. In the Work section you can sort everything by type.",
+    },
+    {
+      keywords: ['game', 'games', 'game developer', 'plow night'],
+      answer: "Yes, Rechcel makes games too. Plow Night is a 3D snowplow game with 100 levels, built with Three.js. It's free to play in your browser, on phone or desktop. You'll find it in the Work section under Games.",
     },
     {
       keywords: ['schedule', 'availability', 'available', 'calendar', 'booking', 'meeting', 'time'],

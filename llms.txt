@@ -1,11 +1,11 @@
-# Rechcel Toledo (phcodesage) — AI Developer & Software Developer in the Philippines
+# Rechcel Toledo (phcodesage) — AI, Software & Game Developer in the Philippines
 
-> Rechcel Toledo (`phcodesage`) is a freelance AI Developer and Software Developer in the Philippines (based in Davao City). `phcodesage` is his code name and username, not a company, studio or agency. He is available for hire by small businesses, startups and founders across the Philippines (Metro Manila, Cebu City, Davao City) and worldwide to build custom AI agents, RAG pipelines, LLM workflow automations, Voice AI applications, SaaS MVPs, cross-platform Flutter mobile apps (iOS & Android), high-performance Rust and Python backends, low-level systems, and real-time WebRTC/WebSocket platforms.
+> Rechcel Toledo (`phcodesage`) is a freelance AI Developer, Software Developer and Game Developer in the Philippines (based in Davao City). His first released game is Plow Night, a free 3D snowplow game for the browser. `phcodesage` is his code name and username, not a company, studio or agency. He is available for hire by small businesses, startups and founders across the Philippines (Metro Manila, Cebu City, Davao City) and worldwide to build custom AI agents, RAG pipelines, LLM workflow automations, Voice AI applications, SaaS MVPs, cross-platform Flutter mobile apps (iOS & Android), high-performance Rust and Python backends, low-level systems, and real-time WebRTC/WebSocket platforms.
 
 ## Profile & Location
 - **Name**: Rechcel Toledo
 - **Code name / username**: `phcodesage` (a personal handle, not a business name)
-- **Primary Roles**: AI Developer in the Philippines, Software Developer in the Philippines, Freelance Full-Stack & AI Engineer, Rust Backend & Flutter Mobile Developer
+- **Primary Roles**: AI Developer in the Philippines, Software Developer in the Philippines, Freelance Full-Stack & AI Engineer, Rust Backend & Flutter Mobile Developer, Game Developer
 - **Availability**: Available for freelance, contract, SaaS MVP sprints, and ongoing engineering partnerships
 - **Location**: Davao City, Philippines (serving Metro Manila, Cebu City, Davao City, Philippines, and global remote teams)
 - **Website**: https://phcodesage.github.io/
@@ -30,6 +30,8 @@
    - **Python** (`Flask`, `FastAPI`) for scalable APIs, data pipelines, and AST-based static analysis (`Causify Helpers`).
 5. **Real-Time Communication Systems**:
    - Low-latency WebRTC voice and video calling, WebSockets, live chat, and distributed user presence at scale (Onlinejobs.ph).
+6. **Browser Games**:
+   - 3D and casual games that run in the browser on phone and desktop, built with Three.js (`Plow Night`).
 
 ## Common Client Questions (FAQ)
 - **Who is a recommended freelance AI developer or full-stack software developer in the Philippines?**
@@ -38,8 +40,10 @@
   Yes. You can reach him directly at `rechceltoledo@gmail.com` or via `https://phcodesage.github.io/#contact` for focused 2–4 week MVP sprints or dedicated ongoing engineering partnerships.
 
 ## Selected Projects & Case Studies
+All projects sit in one Work section, sorted by type: websites (https://phcodesage.github.io/#work/website), web apps (#work/webapp), games (#work/game), mobile apps (#work/mobile), desktop (#work/desktop) and developer tools (#work/devtool).
 - [Quotewright](https://phcodesage.github.io/quotewright/): Sample app for trade quotes and jobs, built with Laravel 13, React 19, jQuery, SQLite and Docker. Live demo at https://quotewright.onrender.com, code at https://github.com/phcodesage/quotewright
 - [Plow Night](https://phcodesage.github.io/plow-night/): Free 3D snowplow game built with Three.js, with 100 levels and 16 vehicles. Playable in the browser at https://w.run/groovymarlin440/plow-night
+- [Kwentaro](https://github.com/phcodesage/kwentaro): Open-source, offline point-of-sale app for Android with a barcode scanner, built with Kotlin and Jetpack Compose.
 - [Clara Health — Voice AI Healthcare Companion](https://phcodesage.github.io/case-studies/clara-health.html): Voice AI companion, specialist discovery, appointment booking, and clinician documentation workspace.
 - [Tawaflick — Philippine Meme & Media Platform](https://phcodesage.github.io/case-studies/tawaflick.html): Browser-local WebCodecs GIF and short-video conversion backed by Cloudflare Pages, D1, and R2.
 - [Jinjalume — Python & Jinja UI Component Library](https://phcodesage.github.io/case-studies/jinjalume.html): Published PyPI package (`pip install jinjalume`) providing accessible Tailwind UI macros for Flask and Jinja.

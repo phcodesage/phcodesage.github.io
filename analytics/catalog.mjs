@@ -12,6 +12,7 @@ export const PROJECTS = {
   'causify-helpers': 'Causify Helpers',
   yawp: 'yawp',
   'plow-night': 'Plow Night',
+  kwentaro: 'Kwentaro',
   quotewright: 'Quotewright',
   issueanvil: 'IssueAnvil',
   hearsage: 'Hearsage',
