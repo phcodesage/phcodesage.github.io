@@ -644,7 +644,7 @@ a:hover { text-decoration: underline; color: var(--link); }
 @media (max-width: 480px) { .proof { grid-template-columns: repeat(2, 1fr); } }
 
 /* ---------- Home buttons ---------- */
-.home-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
+.home-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 24px; }
 
 /* ---------- Contact email ---------- */
 .contact-email { display: flex; align-items: center; gap: 8px; margin: 12px 0 0; font-weight: 600; word-break: break-all; }
