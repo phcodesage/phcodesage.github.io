@@ -14,11 +14,11 @@
     },
     {
       keywords: ['name', 'who is rechcel', 'about', 'background', 'bio'],
-      answer: "Rechcel Toledo is a freelance AI, software and game developer who goes by the code name phcodesage and is based in Davao City, Philippines. He builds AI agents, web and mobile products, games, real-time systems, and backend services.",
+      answer: "Rechcel Toledo is a freelance software developer and technical VA who goes by the code name phcodesage and is based in Davao City, Philippines. He builds and looks after websites, apps, AI agents and backend services, and does graphics and video editing too.",
     },
     {
       keywords: ['service', 'services', 'build', 'help', 'project'],
-      answer: "Rechcel builds custom AI agents, RAG pipelines, workflow automation, Voice AI, SaaS MVPs, React/Next.js web apps, Flutter mobile apps, Rust/Python backends, real-time WebRTC/WebSocket systems, and browser games.",
+      answer: "Rechcel builds custom AI agents, RAG pipelines, workflow automation, Voice AI, SaaS MVPs, React/Next.js web apps, Flutter mobile apps, Rust/Python backends, real-time WebRTC/WebSocket systems, and browser games. As a technical VA he also handles website updates, tool setup, graphics and video editing.",
     },
     {
       keywords: ['stack', 'technology', 'tech', 'language', 'framework'],
@@ -35,6 +35,10 @@
     {
       keywords: ['game', 'games', 'game developer', 'plow night'],
       answer: "Yes, Rechcel makes games too. Plow Night is a 3D snowplow game with 100 levels, built with Three.js. It's free to play in your browser, on phone or desktop. You'll find it in the Work section under Games.",
+    },
+    {
+      keywords: ['virtual assistant', 'technical va', 'graphics', 'graphic design', 'video', 'video editing', 'editing', 'reels', 'podcast'],
+      answer: "Yes, Rechcel works as a technical VA too: website updates, content uploads, tool setup, social media graphics, and video editing for podcasts, reels and short clips. Send what you need and you'll get a free quote.",
     },
     {
       keywords: ['schedule', 'availability', 'available', 'calendar', 'booking', 'meeting', 'time'],

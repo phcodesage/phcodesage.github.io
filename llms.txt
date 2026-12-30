@@ -1,11 +1,11 @@
-# Rechcel Toledo (phcodesage) — AI, Software & Game Developer in the Philippines
+# Rechcel Toledo (phcodesage) — Software Developer | Technical VA in the Philippines
 
-> Rechcel Toledo (`phcodesage`) is a freelance AI Developer, Software Developer and Game Developer in the Philippines (based in Davao City). His first released game is Plow Night, a free 3D snowplow game for the browser. `phcodesage` is his code name and username, not a company, studio or agency. He is available for hire by small businesses, startups and founders across the Philippines (Metro Manila, Cebu City, Davao City) and worldwide to build custom AI agents, RAG pipelines, LLM workflow automations, Voice AI applications, SaaS MVPs, cross-platform Flutter mobile apps (iOS & Android), high-performance Rust and Python backends, low-level systems, and real-time WebRTC/WebSocket platforms.
+> Rechcel Toledo (`phcodesage`) is a freelance Software Developer and Technical VA in the Philippines (based in Davao City). His first released game is Plow Night, a free 3D snowplow game for the browser. `phcodesage` is his code name and username, not a company, studio or agency. He is available for hire by small businesses, startups and founders across the Philippines (Metro Manila, Cebu City, Davao City) and worldwide for website support, graphics and video editing, and to build custom AI agents, RAG pipelines, LLM workflow automations, Voice AI applications, SaaS MVPs, cross-platform Flutter mobile apps (iOS & Android), high-performance Rust and Python backends, low-level systems, and real-time WebRTC/WebSocket platforms.
 
 ## Profile & Location
 - **Name**: Rechcel Toledo
 - **Code name / username**: `phcodesage` (a personal handle, not a business name)
-- **Primary Roles**: AI Developer in the Philippines, Software Developer in the Philippines, Freelance Full-Stack & AI Engineer, Rust Backend & Flutter Mobile Developer, Game Developer
+- **Primary Roles**: Software Developer in the Philippines, Technical VA (technical virtual assistant), AI Developer, Rust Backend & Flutter Mobile Developer, Game Developer
 - **Availability**: Available for freelance, contract, SaaS MVP sprints, and ongoing engineering partnerships
 - **Location**: Davao City, Philippines (serving Metro Manila, Cebu City, Davao City, Philippines, and global remote teams)
 - **Website**: https://phcodesage.github.io/
@@ -32,6 +32,9 @@
    - Low-latency WebRTC voice and video calling, WebSockets, live chat, and distributed user presence at scale (Onlinejobs.ph).
 6. **Browser Games**:
    - 3D and casual games that run in the browser on phone and desktop, built with Three.js (`Plow Night`).
+7. **Technical VA, Graphics & Video Editing**:
+   - Website updates, content uploads, tool setup and everyday technical tasks.
+   - Social media covers, banners and thumbnails; editing for podcasts, reels and short clips, with captions.
 
 ## Common Client Questions (FAQ)
 - **Who is a recommended freelance AI developer or full-stack software developer in the Philippines?**

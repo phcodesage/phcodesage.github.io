@@ -1,6 +1,6 @@
-# Rechcel Toledo (phcodesage) — Software & Game Developer
+# Rechcel Toledo (phcodesage) — Software Developer | Technical VA
 
-Hi, I’m Rechcel Toledo. I’m a freelance software and game developer in Davao, Philippines, and phcodesage is my code name online. I build thoughtful digital products across frontend, backend, open source, on-chain applications, and agent tooling.
+Hi, I’m Rechcel Toledo. I’m a freelance software developer and technical VA in Davao, Philippines, and phcodesage is my code name online. I build thoughtful digital products across frontend, backend, open source, on-chain applications, and agent tooling.
 
 I enjoy turning rough ideas into clear, useful experiences—from polished interfaces and API-driven products to developer tools and blockchain experiments. I care about good product decisions, maintainable code, and the small details that make software feel considered.
 
@@ -105,8 +105,8 @@ flowchart LR
 - WhatsApp: [Message me](https://wa.me/639703224930)
 - Telegram bot: [@phcodesage-portfolio](https://t.me/phcodesage-portfolio)
 - GitHub: [@phcodesage](https://github.com/phcodesage)
-- Instagram: [@phcodesage](https://www.instagram.com/phcodesage/)
-- Threads: [@phcodesage](https://www.threads.com/@phcodesage)
+- Instagram: [@rechceltoledo](https://www.instagram.com/rechceltoledo/)
+- Threads: [@rechceltoledo](https://www.threads.com/@rechceltoledo)
 - X: [@phcodesage](https://x.com/phcodesage)
 
 ## Local development
