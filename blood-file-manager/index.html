@@ -20,7 +20,7 @@
     <meta name="twitter:site" content="@phcodesage" />
     <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
     <link rel="preload" href="fonts/openmono-kinky-400.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="style.css?v=20261231" />
+    <link rel="stylesheet" href="style.css?v=20261231b" />
     <script src="../site-analytics.js?v=20261111" defer></script>
     <script src="app.js?v=20261231" defer></script>
     <script type="application/ld+json">
@@ -34,6 +34,7 @@
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "macOS 14.4 or newer",
         "softwareVersion": "0.3.0",
+        "downloadUrl": "https://github.com/phcodesage/blood-file-manager/releases/latest/download/Blood-File-Manager.zip",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "author": { "@type": "Person", "@id": "https://phcodesage.github.io/#rechcel-toledo", "name": "Rechcel Toledo", "alternateName": "phcodesage", "url": "https://phcodesage.github.io/" }
       }
@@ -52,20 +53,21 @@
           <p class="lead">a <span class="stamp">stupidly fast</span> file manager for Mac.<br />every kind of file has <span class="stamp">its own colour</span>, and every app shows <span class="stamp">its own logo</span>.<br />free, open source, and written in <a href="https://blood-lang.org/">Blood</a>.</p>
           <p class="note"><strong>early version.</strong> no search, previews or drag and drop yet. Finder still does more.</p>
 
-          <div class="tabs" role="tablist" aria-label="Get it with an agent or a terminal">
-            <button type="button" role="tab" id="t-agent" aria-controls="p-agent" aria-selected="true">agent</button>
-            <button type="button" role="tab" id="t-term" aria-controls="p-term" aria-selected="false" tabindex="-1">terminal</button>
-          </div>
-          <div role="tabpanel" id="p-agent" aria-labelledby="t-agent"><button type="button" class="command"><code>Set up Blood File Manager from <i>https://github.com/phcodesage/blood-file-manager</i> and open it.</code><span aria-live="polite">copy</span></button></div>
-          <div role="tabpanel" id="p-term" aria-labelledby="t-term" hidden><button type="button" class="command"><code>curl -fsSL <i>https://blood-lang.org/install.sh</i> | sh
-git clone --depth 1 <i>https://github.com/anomalyco/blood</i> ~/blood
-git clone <i>https://github.com/phcodesage/blood-file-manager</i>
-cd blood-file-manager &amp;&amp; scripts/build-mac.sh
-open "dist/Blood File Manager.app"</code><span aria-live="polite">copy</span></button></div>
           <div class="actions">
+            <a class="get" href="https://github.com/phcodesage/blood-file-manager/releases/latest/download/Blood-File-Manager.zip" data-analytics-target="project-link">Download for Mac</a>
             <a class="star" href="https://github.com/phcodesage/blood-file-manager"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 1.500 3.200 6.900 7.500.9-5.500 5.200 1.400 7.500L12 18.300 5.400 22l1.400-7.500L1.300 9.300l7.500-.9z"/></svg>Star on GitHub</a>
           </div>
-          <p class="small">it builds on macOS 15 or newer with Apple silicon, using Apple’s Command Line Tools. the finished app also runs on Intel Macs.</p>
+          <p class="small">free, 1.5 MB. for Macs with Apple silicon (M1 or newer) and macOS 14.4 or newer.</p>
+          <details class="first">
+            <summary>the first time you open it, your Mac will stop you</summary>
+            <p>Apple hasn’t checked this app, so macOS blocks it once. if you’re happy to trust it:</p>
+            <ol>
+              <li>unzip it, move it to Applications and open it. close the warning.</li>
+              <li>open System Settings, then Privacy &amp; Security.</li>
+              <li>scroll down to the message about Blood File Manager and click Open Anyway.</li>
+            </ol>
+            <p>on macOS 14 you can also control-click the app and choose Open.</p>
+          </details>
         </header>
 
         <section class="band" id="try">
@@ -167,11 +169,28 @@ open "dist/Blood File Manager.app"</code><span aria-live="polite">copy</span></b
           </dl>
         </section>
 
+        <section class="band" id="build">
+          <div class="rail"><h2>build it yourself</h2><p>ask a coding agent, or paste the commands. this needs macOS 15 or newer on Apple silicon, and Apple’s Command Line Tools.</p></div>
+          <div>
+          <div class="tabs" role="tablist" aria-label="Get it with an agent or a terminal">
+            <button type="button" role="tab" id="t-agent" aria-controls="p-agent" aria-selected="true">agent</button>
+            <button type="button" role="tab" id="t-term" aria-controls="p-term" aria-selected="false" tabindex="-1">terminal</button>
+          </div>
+          <div role="tabpanel" id="p-agent" aria-labelledby="t-agent"><button type="button" class="command"><code>Set up Blood File Manager from <i>https://github.com/phcodesage/blood-file-manager</i> and open it.</code><span aria-live="polite">copy</span></button></div>
+          <div role="tabpanel" id="p-term" aria-labelledby="t-term" hidden><button type="button" class="command"><code>curl -fsSL <i>https://blood-lang.org/install.sh</i> | sh
+git clone --depth 1 <i>https://github.com/anomalyco/blood</i> ~/blood
+git clone <i>https://github.com/phcodesage/blood-file-manager</i>
+cd blood-file-manager &amp;&amp; scripts/build-mac.sh
+open "dist/Blood File Manager.app"</code><span aria-live="polite">copy</span></button></div>
+          </div>
+        </section>
+
         <section class="band" id="macs">
-          <div class="rail"><h2>older Macs too</h2><p>one app for both kinds of Mac.</p></div>
+          <div class="rail"><h2>which Macs</h2><p>Apple silicon now. Intel is still being tested.</p></div>
           <ul class="facts">
-            <li><b>made for macOS 14.4 or newer,</b> on Apple silicon and Intel.</li>
-            <li><b>opened on macOS 15</b> on GitHub’s Intel and Apple silicon test machines after each change. it has not been tried on macOS 14 itself.</li>
+            <li><b>made for macOS 14.4 or newer,</b> on Apple silicon.</li>
+            <li><b>Intel is experimental.</b> it opens on an Intel test machine, but some letters are drawn with pieces missing there, so there’s no Intel download yet.</li>
+            <li><b>made and used on macOS 27.</b> the version before this one also opened on macOS 15. it has not been tried on macOS 14 itself.</li>
           </ul>
         </section>
       </main>

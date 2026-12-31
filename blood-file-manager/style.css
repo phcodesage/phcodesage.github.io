@@ -54,6 +54,16 @@ svg.defs { position: absolute; width: 0; height: 0; }
 .command:hover span { color: #fff; }
 [hidden] { display: none !important; }
 .actions { display: flex; flex-wrap: wrap; gap: .8em 1.7em; align-items: center; margin-top: 1.4em; }
+.get { position: relative; isolation: isolate; display: inline-flex; align-items: center; min-height: 46px; padding: 0 1.4em; color: var(--ground); font-weight: 700; text-transform: uppercase; }
+.get::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--red); filter: url(#stamp); }
+.get:hover { color: var(--ground); }
+.get:hover::before { background: var(--bright); }
+.first { margin-top: .8em; color: var(--dim); font-size: .9em; max-width: 78ch; }
+.first summary { cursor: pointer; color: var(--bright); width: fit-content; max-width: 100%; padding: 4px 0; }
+.first summary:hover { color: #fff; }
+.first p { margin-top: .6em; }
+.first ol { margin: .6em 0 0; padding-left: 2.4em; }
+#build .tabs { margin-top: 0; }
 .star { display: inline-flex; align-items: center; min-height: 46px; padding: 0 1.2em; gap: .8em; background: var(--panel); color: #eee; }
 .star:hover { background: var(--red); color: var(--ground); }
 .star svg { width: 1.1em; fill: var(--red); }
