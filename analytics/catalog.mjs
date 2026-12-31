@@ -19,6 +19,7 @@ export const PROJECTS = {
   swiftpos: 'SwiftPOS',
   'sagemovies-tui': 'SageMovies TUI',
   virex: 'Virex',
+  'blood-file-manager': 'Blood File Manager',
   beamly: 'Beamly',
   'codesage-orchestrator': 'CodeSage Orchestrator',
   remotex: 'RemoteX',
@@ -35,6 +36,7 @@ export const PAGE_PROJECTS = {
   '/case-studies/jinjalume.html': 'jinjalume',
   '/jinjalume/': 'jinjalume',
   '/plow-night/': 'plow-night',
+  '/blood-file-manager/': 'blood-file-manager',
   '/quotewright/': 'quotewright',
 };
 

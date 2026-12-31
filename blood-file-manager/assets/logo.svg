@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>Blood File Manager</title>
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2523"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4258"/><stop offset="1" stop-color="#c3132d"/></linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#ground)"/>
+  <rect x="103" y="103" width="818" height="818" rx="183" fill="none" stroke="#4a4340" stroke-width="6"/>
+  <path fill="#8c0f22" d="M232 348a48 48 0 0 1 48-48h150a48 48 0 0 1 35 15l42 45h237a48 48 0 0 1 48 48v200H232Z"/>
+  <path fill="url(#front)" d="M232 460a44 44 0 0 1 44-44h472a44 44 0 0 1 44 44v232a52 52 0 0 1-52 52H284a52 52 0 0 1-52-52Z"/>
+  <path fill="#f4f2ee" d="M499 462a15 15 0 0 1 26 0l63 107a88 88 0 1 1-152 0Z"/>
+</svg>
