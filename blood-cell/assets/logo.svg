@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>Blood Cell</title>
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2523"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+    <radialGradient id="disc" cx=".42" cy=".36" r=".7"><stop offset="0" stop-color="#ff4258"/><stop offset=".7" stop-color="#dc1f3a"/><stop offset="1" stop-color="#8c0f22"/></radialGradient>
+    <radialGradient id="dip" cx=".55" cy=".6" r=".6"><stop offset="0" stop-color="#8c0f22"/><stop offset="1" stop-color="#c3132d"/></radialGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#ground)"/>
+  <rect x="103" y="103" width="818" height="818" rx="183" fill="none" stroke="#4a4340" stroke-width="6"/>
+  <rect x="352" y="214" width="320" height="596" rx="64" fill="none" stroke="#f4f2ee" stroke-width="28"/>
+  <rect x="462" y="250" width="100" height="18" rx="9" fill="#f4f2ee"/>
+  <circle cx="512" cy="520" r="132" fill="url(#disc)"/>
+  <circle cx="512" cy="520" r="62" fill="url(#dip)"/>
+</svg>
