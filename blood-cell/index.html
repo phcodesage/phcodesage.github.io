@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blood Cell: Flutter-style phone apps in pure Blood</title>
+    <meta name="description" content="Blood Cell is an open-source framework for building iOS and Android apps in pure Blood. Widgets drawn on the GPU, hot reload on a real phone, and one command to ship to the stores. Pre-alpha." />
+    <link rel="canonical" href="https://phcodesage.github.io/blood-cell/" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Blood Cell" />
+    <meta property="og:title" content="Blood Cell: Flutter-style phone apps in pure Blood" />
+    <meta property="og:description" content="Build iOS and Android apps in pure Blood. Widgets drawn on the GPU, hot reload, and one command to ship to the stores. Pre-alpha and open source." />
+    <meta property="og:url" content="https://phcodesage.github.io/blood-cell/" />
+    <meta property="og:image" content="https://phcodesage.github.io/blood-cell/assets/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Blood Cell: phone apps in pure Blood" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@phcodesage" />
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+    <link rel="preload" href="fonts/openmono-kinky-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css?v=20270101" />
+    <script src="../site-analytics.js?v=20261111" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": "Blood Cell",
+        "url": "https://phcodesage.github.io/blood-cell/",
+        "codeRepository": "https://github.com/bloodcell-dev/blood-cell",
+        "programmingLanguage": "Blood",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "description": "An open-source framework for building iOS and Android apps in pure Blood, with widgets drawn on the GPU, hot reload and one-command store builds. Pre-alpha.",
+        "author": { "@type": "Person", "@id": "https://phcodesage.github.io/#rechcel-toledo", "name": "Rechcel Toledo", "alternateName": "phcodesage", "url": "https://phcodesage.github.io/" }
+      }
+    </script>
+  </head>
+  <body data-analytics-project="blood-cell">
+    <a class="skip" href="#main">Skip to the page</a>
+    <svg class="defs" aria-hidden="true"><defs><filter id="ink" x="-12%" y="-25%" width="124%" height="150%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.025 0.0325" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="stamp" x="-12%" y="-25%" width="124%" height="150%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.055 0.085" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.4" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg>
+
+    <div class="page">
+      <nav class="corner" aria-label="Page"><a href="../#work/mobile">phcodesage</a><a href="https://github.com/bloodcell-dev/blood-cell">github</a></nav>
+
+      <main id="main">
+        <header class="hero">
+          <div>
+            <h1 class="wordmark"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="currentColor"/><circle cx="50" cy="50" r="22" fill="#8c0f22"/></svg><span>Blood Cell</span></h1>
+            <p class="lead">build phone apps in <span class="stamp">pure Blood</span>.<br />widgets drawn <span class="stamp">on the GPU</span>, hot reload on a real phone, and <span class="stamp">one command</span> to ship to the App Store and Google Play.</p>
+            <p class="note"><strong>pre-alpha.</strong> there is no working code yet. this page is the plan, and the first example app, a flashlight, is being built now. <a href="https://blood-lang.org/">Blood</a> itself is pre-alpha too, so expect everything to change.</p>
+            <div class="actions">
+              <a class="get" href="https://github.com/bloodcell-dev/blood-cell" data-analytics-target="project-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>Follow on GitHub</a>
+              <span class="soon"><b>Sponsor</b>coming soon</span>
+            </div>
+          </div>
+          <figure class="phone-wrap">
+            <button class="phone" type="button" aria-pressed="false" aria-label="Flashlight mockup: tap to turn on">
+              <span class="screen"><span class="glow"></span><span class="light"></span><small>tap for light</small></span>
+            </button>
+            <figcaption>a mockup of the first example app. the real one will be drawn by Blood, not by this web page.</figcaption>
+          </figure>
+        </header>
+
+        <section class="band" id="what">
+          <div class="rail"><h2>what it is</h2><p>the missing layer between Blood’s UI library and a phone app you can publish.</p></div>
+          <div class="body">
+            <p>Blood is a fast, safe, compiled language from Anomaly. It already has <code>ui</code>, an official library that draws layout, text, controls and animation on the GPU, with hosts for iOS and Android.</p>
+            <p>What it doesn’t have yet is the part that turns that library into an app on your phone. Blood Cell adds it:</p>
+            <ul class="list" style="margin-top:1em">
+              <li><b>one command</b> <span>to create, run and build an app</span></li>
+              <li><b>hot reload</b> <span>on a real phone, keeping your app’s state</span></li>
+              <li><b>store-ready builds</b> <span>signed AAB for Google Play and IPA for the App Store</span></li>
+              <li><b>phone basics</b> <span>navigation, lifecycle, safe areas and the keyboard, done right</span></li>
+              <li><b>device features</b> <span>notifications, camera, biometrics, secure storage, haptics</span></li>
+            </ul>
+            <div class="command" role="group" aria-label="Planned commands"><code><i>bloodcell</i> create my_app     <em># new app with iOS and Android shells</em>
+<i>bloodcell</i> run --device      <em># run on a phone with hot reload</em>
+<i>bloodcell</i> build android     <em># signed AAB for Google Play</em>
+<i>bloodcell</i> build ios         <em># signed IPA for the App Store</em></code></div>
+            <p class="aside">these commands are the target design. you can’t run them yet.</p>
+          </div>
+        </section>
+
+        <section class="band" id="why">
+          <div class="rail"><h2>why pure Blood</h2><p>one language, from the first pixel to the store upload.</p></div>
+          <div class="body">
+            <ul class="list">
+              <li><b>the same app on every phone.</b> <span>Blood Cell draws its own pixels, like Flutter does, so your app looks and behaves the same on an old Android and a new iPhone.</span></li>
+              <li><b>no JavaScript, Kotlin or Swift to maintain.</b> <span>an app is plain Blood: a state, messages, an update function and a view. platform glue stays as small as it can be.</span></li>
+              <li><b>grows with the language.</b> <span>it builds on Anomaly’s official <code>ui</code> library instead of a new renderer, so every improvement upstream reaches every Blood Cell app.</span></li>
+              <li><b>fast and safe by default.</b> <span>compiled Blood on the device, with no JavaScript bridge in between.</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="band" id="compare">
+          <div class="rail"><h2>how it compares</h2><p>good Blood mobile projects already exist. each takes a different path.</p></div>
+          <div class="body table-wrap">
+            <table class="compare">
+              <thead><tr><th scope="col">project</th><th scope="col">how it draws</th><th scope="col">good to know</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Blood Native</th><td>React Native Fabric views, through Expo</td><td>great if you want the React Native ecosystem. needs JavaScript and Node in the toolchain.</td></tr>
+                <tr><th scope="row">Bone Native</th><td>the phone’s own native views (UIKit, Android views), in pure Blood</td><td>a native look. no hot reload or store CLI yet.</td></tr>
+                <tr class="us"><th scope="row">Blood Cell</th><td>its own pixels, on the GPU, with Anomaly’s <code>ui</code></td><td>the Flutter approach: the same app everywhere, with nothing but Blood and the platform SDKs.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="band" id="roadmap">
+          <div class="rail"><h2>roadmap</h2><p>show something working first, then grow.</p></div>
+          <div class="body">
+            <ol class="road">
+              <li><div><h3>proof of life <span class="tag">now</span></h3><p class="m">milestone 0</p></div><ul><li class="now">a flashlight example app, drawn with <code>ui</code></li><li>a counter app on a real Android phone and a real iPhone</li><li>a minimal <code>bloodcell create</code> and <code>bloodcell run</code></li></ul></li>
+              <li><div><h3>developer loop</h3><p class="m">milestone 1</p></div><ul><li>hot reload on the device, keeping state</li><li>navigation: stacks, tabs, sheets, back gestures</li><li>safe areas, the keyboard, pause and resume</li></ul></li>
+              <li><div><h3>ship it</h3><p class="m">milestone 2</p></div><ul><li><code>bloodcell build</code> for signed AAB and IPA</li><li>icons, splash screens and permissions from one config file</li><li>a CI recipe that builds for both stores</li></ul></li>
+              <li><div><h3>phone features</h3><p class="m">milestone 3</p></div><ul><li>notifications, secure storage, biometrics, clipboard, haptics</li><li>camera, location, deep links</li><li>a plugin format for device features, in Blood</li></ul></li>
+              <li><div><h3>ecosystem</h3><p class="m">milestone 4</p></div><ul><li>starter templates and a widget gallery</li><li>accessibility testing with VoiceOver and TalkBack</li><li>a first real app on both stores</li></ul></li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="band" id="join">
+          <div class="rail"><h2>get involved</h2><p>the very start is the best time to shape it.</p></div>
+          <div class="body">
+            <ul class="list">
+              <li><b>watch the repo</b> <span>to see the first pieces land.</span></li>
+              <li><b>try and report.</b> <span>run Blood’s <code>ui</code> examples on your phone and open an issue with what worked and what broke.</span></li>
+              <li><b>share what you know.</b> <span>Android NDK, iOS signing, GPU rendering and Flutter’s engine are all very welcome.</span></li>
+              <li><b>sponsor.</b> <span>sponsorship will pay for real test phones, the Apple developer fee and focused time. the sponsor page is coming soon.</span></li>
+            </ul>
+            <div class="actions">
+              <a class="get" href="https://github.com/bloodcell-dev/blood-cell" data-analytics-target="project-link">Blood Cell on GitHub</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>made by <a href="../">Rechcel Toledo (phcodesage)</a>. open source under the Apache License 2.0. <a href="https://github.com/bloodcell-dev/blood-cell">code on GitHub</a>.</p>
+        <p>an independent project, not made by Anomaly or the Blood team. the look and typefaces follow <a href="https://blood-lang.org/">blood-lang.org</a>. Flutter is a trademark of Google LLC and is named only to describe the approach. fonts: <a href="fonts/OpenMono-OFL.txt">OpenMono</a> and <a href="fonts/Anton-OFL.txt">Anton</a>, under the Open Font License.</p>
+      </footer>
+    </div>
+    <script>
+      document.querySelector(".phone").addEventListener("click", (e) => {
+        const on = e.currentTarget.getAttribute("aria-pressed") !== "true";
+        e.currentTarget.setAttribute("aria-pressed", String(on));
+        e.currentTarget.setAttribute("aria-label", on ? "Flashlight mockup: on, tap to turn off" : "Flashlight mockup: tap to turn on");
+        e.currentTarget.querySelector("small").textContent = on ? "light on" : "tap for light";
+      });
+    </script>
+  </body>
+</html>
